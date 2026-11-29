@@ -177,6 +177,89 @@
       "price": "早鸟票 180 元，预售票 198 元，全价票 238 元，早鸟双人票 340 元，双人票 370 元",
       "sourceUrl": "https://www.showstart.com/event/315671",
       "updates": []
+    },
+    {
+      "id": "trickyzb-shanghai-20261204",
+      "artist": "TrickYZB、ICE 杨长青、BLOW FEVER、Lil MILK",
+      "title": "《CN SWAG》巡演上海站",
+      "date": "2026-12-04",
+      "time": "20:00",
+      "venue": "星在文化中心 2F未来剧场",
+      "district": "普陀区",
+      "genre": "Hip-Hop",
+      "price": "早鸟票 158 元，预售票 188 元，全价票 198 元，VIP 票 248 元，双人票 388 元",
+      "sourceUrl": "https://www.showstart.com/event/316037",
+      "updates": []
+    },
+    {
+      "id": "zhangfangzhao-shanghai-20261204",
+      "artist": "张方钊",
+      "title": "「蛋巡」2026 巡演上海站",
+      "date": "2026-12-04",
+      "time": "19:30",
+      "venue": "GT·CH8 LIVE（上海店）",
+      "district": "普陀区",
+      "genre": "Hip-Hop",
+      "price": "全价票 288 元，速通票 358 元，VIP 票 428 元",
+      "sourceUrl": "https://www.showstart.com/event/315115",
+      "updates": [
+        {
+          "type": "售罄",
+          "sourceUrl": "https://www.showstart.com/event/315115"
+        }
+      ]
+    },
+    {
+      "id": "guibian-shanghai-20261205",
+      "artist": "鬼卞",
+      "title": "「FOR TEN」巡演上海站",
+      "date": "2026-12-05",
+      "time": "20:00",
+      "venue": "瓦肆 VAS est（徐汇店）",
+      "district": "徐汇区",
+      "genre": "Hip-Hop",
+      "price": "全价票 198 元，VIP 票 288 元",
+      "sourceUrl": "https://www.showstart.com/event/309354",
+      "updates": []
+    },
+    {
+      "id": "5ive5ive-88lien-shanghai-20261212",
+      "artist": "5IVE5IVE、88LIEN",
+      "title": "《KULT》冬季信号上海站",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "venue": "新歌空间",
+      "district": "长宁区",
+      "genre": "Hip-Hop",
+      "price": "早鸟票 158 元，普通票 168 元，VIP 票 268 元",
+      "sourceUrl": "https://www.showstart.com/event/317086",
+      "updates": []
+    },
+    {
+      "id": "foolmoon-shanghai-20261218",
+      "artist": "愚月 FoolMoon、直火帮 feezy",
+      "title": "「环形回溯」上海站",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "新歌空间",
+      "district": "长宁区",
+      "genre": "Hip-Hop",
+      "price": "预售票 168 元，全价票 188 元，磁带票 268 元",
+      "sourceUrl": "https://www.showstart.com/event/316325",
+      "updates": []
+    },
+    {
+      "id": "yee-shanghai-20261227",
+      "artist": "于意 YEE",
+      "title": "「E」巡演上海站",
+      "date": "2026-12-27",
+      "time": "20:00",
+      "venue": "新歌空间",
+      "district": "长宁区",
+      "genre": "Hip-Hop",
+      "price": "预售票 158 元，全价票 198 元，VIP 票 268 元",
+      "sourceUrl": "https://www.showstart.com/event/315505",
+      "updates": []
     }
   ]
 }
