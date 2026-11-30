@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-11-30T00:59:23Z",
+  "syncedAt": "2026-11-30T00:59:36Z",
   "health": [
     {
       "id": "gsc",
@@ -3758,7 +3758,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Love Live！Sunshine"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3775,7 +3778,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "排球少年 毛绒玩偶",
+        "排球少年"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3790,7 +3797,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MUJINA INTO THE DEEP"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3805,7 +3815,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "迷宫饭"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3822,7 +3835,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "剧场版 咒术回战 0 毛绒玩偶",
+        "剧场版 咒术回战 0"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3837,7 +3854,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "拷问打工人的日常 服饰",
+        "拷问打工人的日常"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3852,7 +3873,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地狱乐 亚克力钥匙扣",
+        "地狱乐"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3867,7 +3892,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "轻音少女"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3884,7 +3912,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我推的孩子"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3899,7 +3930,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "末日三问"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3914,7 +3948,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "蔚蓝档案 拍立得照片",
+        "蔚蓝档案"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -3931,7 +3969,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/769/resize/d37629-769-23e5d4e4558d9920765f-19.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3946,7 +3987,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "金牌得主"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3961,7 +4005,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "千岁同学在波子汽水瓶内 徽章",
+        "千岁同学在波子汽水瓶内"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3976,7 +4024,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "冰之城墙"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3991,7 +4042,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "青春猪头少年"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4006,7 +4060,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "百日战纪 -最终防卫学园- 亚克力立牌",
+        "百日战纪 -最终防卫学园-"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4021,7 +4079,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "终天教团 亚克力立牌",
+        "终天教团"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4036,7 +4098,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "薰香花朵凛然绽放"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4051,7 +4116,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "柊葵"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4066,7 +4134,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "败犬女主太多了"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4081,7 +4152,8 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "amnibus",
@@ -4096,7 +4168,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我的英雄学院"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4110,7 +4185,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Ado 入浴剂",
+        "Ado"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4126,7 +4205,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 服饰",
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4140,7 +4223,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "面包超人 服饰",
+        "面包超人"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4154,7 +4241,8 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "amnibus",
@@ -4169,7 +4257,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "天使怪盗"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4183,7 +4274,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "刀剑乱舞"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4200,7 +4294,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "葬送的芙莉莲 亚克力立牌",
+        "葬送的芙莉莲"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4215,7 +4313,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "菈菈的婚礼 亚克力立牌",
+        "菈菈的婚礼"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4230,7 +4332,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "佐贺偶像是传奇"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4245,7 +4350,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "pop'n music High☆Cheers"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4260,7 +4368,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "天幕的加德加尔 徽章",
+        "天幕的加德加尔"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4275,7 +4387,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "守护甜心 毛绒玩偶",
+        "守护甜心"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4292,7 +4408,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "进击的巨人 徽章",
+        "进击的巨人"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4307,7 +4427,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "被赠与的未来 徽章",
+        "被赠与的未来"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4322,7 +4446,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "把错的人变成魔法少女了"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4337,7 +4464,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "守护甜心 徽章",
+        "守护甜心"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4352,7 +4483,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "请问您今天要来点兔子吗 毛绒玩偶",
+        "请问您今天要来点兔子吗"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -4367,7 +4502,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1092/resize/d42572-1092-2c149214801e5e08c4d5-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "猫娘乐园"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4384,7 +4522,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "蓝色监狱"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4399,7 +4540,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "防风少年"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4414,7 +4558,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ハレルヤベイビー"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4429,7 +4576,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "闪电十一人"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4444,7 +4594,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "桃源暗鬼"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4459,7 +4612,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Re:从零开始的异世界生活"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4476,7 +4632,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "文豪野犬 汪！2"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4491,7 +4650,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "忍者乱太郎"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4506,7 +4668,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "被抛弃的圣女的异世界美食之旅 徽章",
+        "被抛弃的圣女的异世界美食之旅"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4521,7 +4687,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MILGRAM"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4536,7 +4705,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "想在你死去之前谈场恋爱"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4553,7 +4725,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "进击的巨人 徽章",
+        "进击的巨人"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4568,7 +4744,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ワールド イズ ダンシング 徽章",
+        "ワールド イズ ダンシング"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4583,7 +4763,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "幼女战记II 徽章",
+        "幼女战记II"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4597,7 +4781,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "刀剑乱舞 戒指",
+        "刀剑乱舞"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4611,7 +4799,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "啪啦啪啦啪 服饰",
+        "啪啦啪啦啪"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4626,7 +4818,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "坂本日常"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4641,7 +4836,11 @@
         "万代"
       ],
       "thumbnail": "https://prtimes.jp/i/55569/1018/resize/d55569-1018-f09fa58cf5ddc76fe1ef-29.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "超级弹丸论破2 再见绝望学园 亚克力立牌",
+        "超级弹丸论破2 再见绝望学园"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4656,7 +4855,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "致身处最遥远之地的你 海报",
+        "致身处最遥远之地的你"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4671,7 +4874,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "游戏人生 ZERO"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4687,7 +4893,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "吉伊卡哇"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4701,7 +4910,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "すごいぬ T恤",
+        "すごいぬ"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4715,7 +4928,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "星之卡比 卡套",
+        "星之卡比"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4731,7 +4948,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达逆袭的夏亚 夹克",
+        "高达逆袭的夏亚"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4746,7 +4967,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MILGRAM",
+        "安魂曲"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -4761,7 +4986,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1088/resize/d42572-1088-83dda93a4d862d0e39c4-6.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "宫子 黏土人",
+        "蔚蓝档案 宫子"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4776,7 +5005,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "家庭教师 徽章",
+        "家庭教师"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -4791,7 +5024,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "租借女友 服饰",
+        "租借女友"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -4808,7 +5045,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/768/resize/d37629-768-dde2aff7cd560a93e84d-1.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4824,7 +5064,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 连帽卫衣",
+        "高达"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -4841,7 +5085,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/767/resize/d37629-767-60972e5db19547abf0dd-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -4858,7 +5103,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/766/resize/d37629-766-5c2ca6ab3990d929c326-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "amnibus",
@@ -4873,7 +5119,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "BLACK TORCH"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4889,7 +5138,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达逆袭的夏亚 夹克",
+        "高达逆袭的夏亚"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4905,7 +5158,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达THE ORIGIN"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4921,7 +5177,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -4937,7 +5196,11 @@
       "brands": [
         "GSC"
       ],
-      "thumbnail": "https://prtimes.jp/i/42572/1084/resize/d42572-1084-4b33f7a2071597650eaa-0.jpg"
+      "thumbnail": "https://prtimes.jp/i/42572/1084/resize/d42572-1084-4b33f7a2071597650eaa-0.jpg",
+      "productKeywords": [
+        "吉伊卡哇 黏土人",
+        "吉伊卡哇"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -4952,7 +5215,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1089/resize/d42572-1089-9fb0278323f471db4551-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "猫娘乐园"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -4966,7 +5232,10 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "VALKYRIE TUNE"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -4983,7 +5252,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/765/resize/d37629-765-b7f6a8414b250a95372e-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -4999,7 +5271,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5015,7 +5290,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5031,7 +5309,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5045,7 +5326,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "黑子的篮球"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5059,7 +5343,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "未花 比例手办",
+        "蔚蓝档案 未花"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5074,7 +5362,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1086/resize/d42572-1086-443a85631625066a2aa1-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ドーンゲイザー"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5088,7 +5379,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "TIGER & BUNNY"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5104,7 +5398,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达UC 夹克",
+        "高达UC"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5118,7 +5416,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "面包超人 童装",
+        "面包超人"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5134,7 +5436,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 格纹衬衫",
+        "高达"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5148,7 +5454,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者",
+        "东京复仇者 UNLIMITED"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5162,7 +5472,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "刀剑乱舞"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -5179,7 +5492,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/764/resize/d37629-764-8838dfaf0f7b7099f5b8-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "DND feat. KUROMI"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -5196,7 +5512,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/763/resize/d37629-763-f3a6271794e7edcb8966-1.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Sanrio Kawaii Me Live"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5210,7 +5529,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "面包超人"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -5227,7 +5549,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/762/resize/d37629-762-5c9eb54507471ac028f7-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "大耳狗"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5241,7 +5566,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者",
+        "东京复仇者 UNLIMITED"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5256,7 +5585,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1085/resize/d42572-1085-12e10bead6b5c98d2cdf-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "机动警察"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5271,7 +5603,11 @@
         "万代"
       ],
       "thumbnail": "https://prtimes.jp/i/55569/1004/resize/d55569-1004-b070c5f22065e7da388e-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "嘟嘟脸恶作剧 亚克力立牌",
+        "嘟嘟脸恶作剧"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5287,7 +5623,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 T恤",
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5301,7 +5641,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "面包超人 挂件",
+        "面包超人"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -5318,7 +5662,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/761/resize/d37629-761-3fb84c576b13287f6b65-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "bandai",
@@ -5332,7 +5677,8 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -5347,7 +5693,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1081/resize/d42572-1081-9a6600cb286b7444c140-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "机动警察"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5363,7 +5712,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "蓝色监狱"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5377,7 +5729,8 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "bandai",
@@ -5393,7 +5746,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5408,7 +5764,11 @@
         "万代"
       ],
       "thumbnail": "https://prtimes.jp/i/55569/997/resize/d55569-997-b695e454bdf7a55fc467-27.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "嘟嘟脸恶作剧 亚克力立牌",
+        "嘟嘟脸恶作剧"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5424,7 +5784,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 T恤",
+        "高达"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -5441,7 +5805,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/760/resize/d37629-760-447c322eb7142f948493-20.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "玛伦兔",
+        "花小兔"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5457,7 +5825,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 贴纸",
+        "高达"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5471,7 +5843,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者",
+        "防风少年"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -5486,7 +5862,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "BLACK TORCH 亚克力立牌",
+        "BLACK TORCH"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5501,7 +5881,11 @@
         "万代"
       ],
       "thumbnail": "https://prtimes.jp/i/55569/995/resize/d55569-995-1d8043e9b0bd647be4d8-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "心跳回忆 Girl’s Side 1st Love 戒指",
+        "心跳回忆 Girl’s Side 1st Love"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5517,7 +5901,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 T恤",
+        "高达"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5531,7 +5919,10 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "グリザイアの新果実 -集結の百果-"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5545,7 +5936,8 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "bandai",
@@ -5561,7 +5953,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "独角兽高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5575,7 +5970,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "美少女战士"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5591,7 +5989,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 盒绘T恤",
+        "高达"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5605,7 +6007,10 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "COCORO"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5621,7 +6026,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达SEED FREEDOM"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -5638,7 +6046,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/759/resize/d37629-759-02ffce36e2df24977383-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "布丁狗"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5652,7 +6063,8 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "bandai",
@@ -5668,7 +6080,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达逆袭的夏亚 飞行夹克",
+        "高达逆袭的夏亚"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5682,7 +6098,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者",
+        "东京复仇者 UNLIMITED"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5697,7 +6117,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1076/resize/d42572-1076-26d9cd5eddb454d22bfd-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "猫娘乐园"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5712,7 +6135,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1069/resize/d42572-1069-acb4c93acb5a70894693-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "生盐诺亚 可动手办",
+        "蔚蓝档案 生盐诺亚"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5726,7 +6153,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "HiGH&LOW"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5742,7 +6172,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达W T恤",
+        "高达W"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5758,7 +6192,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达X 徽章",
+        "高达X"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5772,7 +6210,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "面包超人 夹克",
+        "面包超人"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5786,7 +6228,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "布丁狗 靠垫",
+        "布丁狗"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5800,7 +6246,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "刀剑乱舞"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -5817,7 +6266,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/758/resize/d37629-758-b9c27a8463f564e82a25-6.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -5834,7 +6284,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/757/resize/d37629-757-3cee2039e6f88eceebc0-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "布丁狗"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5849,7 +6302,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1059/resize/d42572-1059-549a5660156390ce4ec1-8.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ういだがー"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5864,7 +6320,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1074/resize/d42572-1074-e58cb57f480310f216db-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "机动警察"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5881,7 +6340,11 @@
         "万代"
       ],
       "thumbnail": "https://prtimes.jp/i/55569/955/resize/d55569-955-1af541e23eee1877974f-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "药屋少女的呢喃 亚克力立牌",
+        "药屋少女的呢喃"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -5896,7 +6359,8 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1073/resize/d42572-1073-fd6c7fff172098d17f0e-2.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -5911,7 +6375,8 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1058/resize/d42572-1058-6e03ebd7f02d7f069dfe-10.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -5925,7 +6390,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "渚 比例手办",
+        "蔚蓝档案 渚"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5941,7 +6410,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5957,7 +6429,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "哈曼·卡恩 T恤",
+        "高达ZZ"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5973,7 +6449,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -5989,7 +6468,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 T恤",
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6005,7 +6488,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达UC"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6019,7 +6505,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者",
+        "东京复仇者 UNLIMITED"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6034,7 +6524,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1066/resize/d42572-1066-8a1dbfc48199fc639f98-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "VALKYRIE TUNE 原声带",
+        "VALKYRIE TUNE"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -6051,7 +6545,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/755/resize/d37629-755-3932ed70f57f9c7b6bae-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "花丸幽灵"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -6068,7 +6565,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/756/resize/d37629-756-9c9fe7c7e4ff6fbfcc0b-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "bandai",
@@ -6082,7 +6580,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "偶像活动"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6096,7 +6597,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者",
+        "东京复仇者 UNLIMITED"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6112,7 +6617,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达X T恤",
+        "高达X"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6127,7 +6636,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1065/resize/d42572-1065-2aa38cf3c006ca13717b-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "塞蕾丝缇雅 表情配件",
+        "塞蕾丝缇雅"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6142,7 +6655,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1044/resize/d42572-1044-6ff955e16a91a132eb19-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "日奈 黏土人",
+        "蔚蓝档案 日奈"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -6159,7 +6676,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/754/resize/d37629-754-e2579d95f00d3e50145b-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "チアリステイルズ"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6173,7 +6693,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "诺亚 比例手办",
+        "蔚蓝档案 诺亚"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6189,7 +6713,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 T恤",
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6203,7 +6731,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "面包超人 T恤",
+        "面包超人"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6219,7 +6751,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达ZZ T恤",
+        "高达ZZ"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6234,7 +6770,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1061/resize/d42572-1061-227e48312ae5f9cabd1d-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "亚北音留 表情配件",
+        "弱音白 表情配件"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6249,7 +6789,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1060/resize/d42572-1060-6b45d0fc8eaaab478220-8.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "VALKYRIE TUNE"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6265,7 +6808,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 衬衫",
+        "高达"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6279,7 +6826,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "柚子 手办",
+        "蔚蓝档案 柚子"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6295,7 +6846,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 T恤",
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6311,7 +6866,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 服饰",
+        "高达"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6325,7 +6884,10 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "新世纪福音战士"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6339,7 +6901,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "刀剑乱舞"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -6356,7 +6921,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/753/resize/d37629-753-241ed56ba1bd39a08894-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Hapidanbui"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6372,7 +6940,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 徽章",
+        "高达"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6387,7 +6959,11 @@
         "万代"
       ],
       "thumbnail": "https://prtimes.jp/i/55569/946/resize/d55569-946-144417660417824bd05e-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "梦之祭！R 亚克力立牌",
+        "梦之祭！R"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -6404,7 +6980,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/751/resize/d37629-751-cace96948c2a20e57be2-7.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "布丁狗"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6419,7 +6998,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1045/resize/d42572-1045-612618e8f7f3f340cb98-7.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "亚子 黏土人",
+        "蔚蓝档案 亚子"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6435,7 +7018,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达",
+        "高达ZZ"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -6452,7 +7039,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/750/resize/d37629-750-778c82e6ec81345eedc8-10.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "bandai",
@@ -6466,7 +7054,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "刀剑乱舞"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -6483,7 +7074,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/748/resize/d37629-748-6c595dbbad337c0f93c9-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -6497,7 +7089,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "妃咲 比例手办",
+        "蔚蓝档案 妃咲"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6513,7 +7109,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 T恤",
+        "高达"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6527,7 +7127,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者",
+        "东京复仇者 UNLIMITED"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6541,7 +7145,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "刀剑乱舞"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6556,7 +7163,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1050/resize/d42572-1050-cca09e2c51105af183f5-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "猫娘乐园"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6571,7 +7181,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1046/resize/d42572-1046-14ca373dc498abe86a96-24.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "初音未来"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6586,7 +7199,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1049/resize/d42572-1049-b915a88b4ea9ffbae641-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "机动警察 拼装模型",
+        "机动警察"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6601,7 +7218,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1051/resize/d42572-1051-1d3c854b7cc36144a0f1-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地狱乐"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -6618,7 +7238,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/746/resize/d37629-746-6c3bad8abc577a4371a8-22.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -6635,7 +7256,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/744/resize/d37629-744-0844244510cfc02ddb58-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Sanrio Kawaii Me Live"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -6652,7 +7276,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/743/resize/d37629-743-c32a6c74faa7625889ff-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -6666,7 +7291,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "爱丽丝 比例手办",
+        "蔚蓝档案 爱丽丝"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6681,7 +7310,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1032/resize/d42572-1032-9a27608bd74029b5299b-7.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "白子＊恐怖 可动手办",
+        "蔚蓝档案 白子＊恐怖"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6697,7 +7330,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "闪光的哈萨维"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6713,7 +7349,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "阿斯兰·萨拉 太阳镜",
+        "阿斯兰·萨拉"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6729,7 +7369,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "闪光的哈萨维 T恤",
+        "闪光的哈萨维"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -6744,7 +7388,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1025/resize/d42572-1025-ff17859152cee106597b-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "未花 黏土人",
+        "蔚蓝档案 未花"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6758,7 +7406,8 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "bandai",
@@ -6772,7 +7421,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "面包超人 T恤",
+        "面包超人"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6788,7 +7441,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达X T恤",
+        "高达X"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -6802,7 +7459,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "刀剑乱舞"
+      ]
     },
     {
       "sourceId": "bandai",
