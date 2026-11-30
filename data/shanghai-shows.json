@@ -260,6 +260,43 @@
       "price": "预售票 158 元，全价票 198 元，VIP 票 268 元",
       "sourceUrl": "https://www.showstart.com/event/315505",
       "updates": []
+    },
+    {
+      "id": "domi-jd-beck-shanghai-20261208",
+      "artist": "DOMi & JD BECK",
+      "title": "WHO ASKED？2026 巡演上海站",
+      "date": "2026-12-08",
+      "time": "20:30",
+      "venue": "MODERN SKY LAB 上海",
+      "district": "虹口区",
+      "genre": "爵士 / Hip-Hop 融合",
+      "price": "预售票 280 元，全价票 360 元",
+      "sourceUrl": "https://www.showstart.com/event/310490",
+      "updates": []
+    },
+    {
+      "id": "against-the-current-shanghai-20270110",
+      "artist": "Against The Current",
+      "title": "TILL DEATH & BACK TOUR 上海站",
+      "date": "2027-01-10",
+      "time": "20:00",
+      "venue": "MODERN SKY LAB 上海",
+      "district": "虹口区",
+      "genre": "欧美流行摇滚",
+      "price": "全价票 320 元，VIP 票 720 元",
+      "sourceUrl": "https://www.livenation.cn/event/against-the-current-till-death-and-back-tour-shanghai-tickets-edp1699787",
+      "updates": [
+        {
+          "type": "上海站官宣及开票时间公布",
+          "at": "2026-09-24T16:00:00+08:00",
+          "sourceUrl": "https://www.sina.cn/news/detail/5346703125513450.html"
+        },
+        {
+          "type": "开售",
+          "at": "2026-09-28T12:00:00+08:00",
+          "sourceUrl": "https://www.sina.cn/news/detail/5346703125513450.html"
+        }
+      ]
     }
   ]
 }
