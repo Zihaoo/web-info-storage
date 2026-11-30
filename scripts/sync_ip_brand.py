@@ -7,7 +7,9 @@ from urllib.request import Request, urlopen
 root = Path(__file__).resolve().parents[1] / "data/ip-brand-news"
 site = "https://ip-brand-daily-radar.dazzlingfir5.chatgpt.site"
 def api(route, method="GET"):
-    with urlopen(Request(site + "/api/" + route, method=method), timeout=60) as response:
+    req = Request(site + "/api/" + route, method=method,
+                  headers={"User-Agent": "Mozilla/5.0"})
+    with urlopen(req, timeout=60) as response:
         return json.load(response)
 def save(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
