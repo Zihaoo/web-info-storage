@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-11-29T01:03:53.692Z",
+  "syncedAt": "2026-11-30T00:59:23Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-11-29T01:03:27.922Z",
-      "success": "2026-11-29T01:03:27.922Z",
+      "attempt": "2026-11-30T00:57:04.442Z",
+      "success": "2026-11-30T00:57:04.442Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-11-29T01:03:27.922Z",
-      "success": "2026-11-29T01:03:27.922Z",
+      "attempt": "2026-11-30T00:57:04.442Z",
+      "success": "2026-11-30T00:57:04.442Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-11-29T01:03:27.922Z",
-      "success": "2026-11-29T01:03:27.922Z",
+      "attempt": "2026-11-30T00:57:04.442Z",
+      "success": "2026-11-30T00:57:04.442Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-11-29T01:03:27.922Z",
-      "success": "2026-11-29T01:03:27.922Z",
+      "attempt": "2026-11-30T00:57:04.442Z",
+      "success": "2026-11-30T00:57:04.442Z",
       "error": null
     }
   ],
@@ -41,7 +41,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "更衣人偶坠入爱河"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -56,7 +59,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "鼻毛真拳"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -71,7 +77,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "约会大作战"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -86,7 +95,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "梦色糕点师"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -101,7 +113,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "军火女王"
+      ]
     },
     {
       "thumbnail": "https://prtimes.jp/i/55569/1076/resize/d55569-1076-aa5e38fed53d8d7cbe46-29.jpg",
@@ -116,7 +131,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "嘟嘟脸恶作剧 亚克力立牌",
+        "嘟嘟脸恶作剧"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -132,7 +151,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达ZZ 徽章",
+        "高达ZZ"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -146,7 +169,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "面包超人 保暖外套",
+        "面包超人"
+      ]
     },
     {
       "thumbnail": "https://prtimes.jp/i/42572/1102/resize/d42572-1102-85d9372910eeab3056c2-0.jpg",
@@ -161,7 +188,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "普拉娜 黏土人",
+        "蔚蓝档案 普拉娜"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -176,7 +207,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "SMELL"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -191,7 +225,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "星塔旅人"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -206,7 +243,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "虹咲学园偶像同好会"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -221,7 +261,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "双子と先生",
+        "どうせなら彼岸まで"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -236,7 +280,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "转生史莱姆 徽章",
+        "转生史莱姆"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -251,7 +299,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "块魂 腕表",
+        "块魂"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -267,6 +319,10 @@
       "brands": [
         "AMNIBUS",
         "ARMABIANCA"
+      ],
+      "productKeywords": [
+        "虹咲学园偶像同好会 T恤",
+        "虹咲学园偶像同好会"
       ]
     },
     {
@@ -282,7 +338,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "百米 徽章",
+        "百米"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -297,7 +357,8 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "amnibus",
@@ -312,7 +373,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "百米 画框",
+        "百米"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -327,7 +392,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "想和你一起死去 亚克力钥匙扣",
+        "想和你一起死去"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -342,7 +411,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高校！奇面组 亚克力摆件",
+        "高校！奇面组"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -357,7 +430,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高校！奇面组 亚克力标记挂件",
+        "高校！奇面组"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -372,7 +449,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "少女与战车 最终章"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -388,6 +468,9 @@
       "brands": [
         "AMNIBUS",
         "ARMABIANCA"
+      ],
+      "productKeywords": [
+        "学园偶像大师"
       ]
     },
     {
@@ -404,6 +487,9 @@
       "brands": [
         "AMNIBUS",
         "ARMABIANCA"
+      ],
+      "productKeywords": [
+        "进击的巨人"
       ]
     },
     {
@@ -420,6 +506,10 @@
       "brands": [
         "AMNIBUS",
         "ARMABIANCA"
+      ],
+      "productKeywords": [
+        "数码宝贝驯兽师 亚克力立牌",
+        "数码宝贝驯兽师"
       ]
     },
     {
@@ -435,7 +525,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ワールド イズ ダンシング"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -450,7 +543,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "鬼灯的冷彻 亚克力立牌",
+        "鬼灯的冷彻"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -465,7 +562,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "花垣武道 桌垫",
+        "东京复仇者 花垣武道"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -480,7 +581,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "魔法科高中的劣等生 徽章",
+        "魔法科高中的劣等生"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -495,7 +600,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "神椿市建设中"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -510,7 +618,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "游戏人生 白 画布装饰画",
+        "游戏人生 白"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -525,7 +637,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MILGRAM 毛绒玩偶",
+        "MILGRAM"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -540,7 +656,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "胆小千金 徽章",
+        "胆小千金"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -556,7 +676,11 @@
         "ARMABIANCA",
         "A3"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "忍者乱太郎 桌垫",
+        "忍者乱太郎"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -571,7 +695,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MUJINA INTO THE DEEP 签绘板",
+        "MUJINA INTO THE DEEP"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -588,7 +716,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "魔法少女小圆"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -603,7 +734,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "伊藤润二 Maniac 徽章",
+        "伊藤润二 Maniac"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -618,6 +753,10 @@
       ],
       "brands": [
         "万代"
+      ],
+      "productKeywords": [
+        "高达 SEED FREEDOM 手镯",
+        "高达 SEED FREEDOM"
       ]
     },
     {
@@ -633,6 +772,10 @@
       ],
       "brands": [
         "万代"
+      ],
+      "productKeywords": [
+        "高达 SEED FREEDOM 飞行夹克",
+        "高达 SEED FREEDOM"
       ]
     },
     {
@@ -648,7 +791,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "棋魂"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -663,7 +809,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "音击 Re:Fresh",
+        "舞萌 DX"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -680,7 +830,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "咒术回战"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -695,7 +848,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "失忆投捕"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -712,7 +868,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "龙珠Z"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -727,7 +886,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ジャンケットバンク"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -744,7 +906,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "鬼灭之刃"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -761,7 +926,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "间谍过家家"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -776,7 +944,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "黑塔利亚"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -791,7 +962,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "石纪元"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -806,7 +980,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我的英雄学院"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -823,7 +1000,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "银魂"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -840,7 +1020,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "怪兽8号"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -857,7 +1040,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "火影忍者疾风传"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -874,7 +1060,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "排球少年"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -889,7 +1078,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "蓝箱"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -904,7 +1096,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "圣斗士星矢"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -919,7 +1114,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "坂本日常"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -934,7 +1132,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "黄金神威"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -949,7 +1150,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "闪电十一人"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -965,7 +1169,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "真·飞鸟 飞行夹克",
+        "高达SEED FREEDOM 真·飞鸟"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -981,7 +1189,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "基拉·大和 飞行夹克",
+        "高达SEED FREEDOM 基拉·大和"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -997,7 +1209,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "thumbnail": "https://prtimes.jp/i/37629/776/resize/d37629-776-1fbe87787bb0d72bed4b-9.jpg"
+      "thumbnail": "https://prtimes.jp/i/37629/776/resize/d37629-776-1fbe87787bb0d72bed4b-9.jpg",
+      "productKeywords": [
+        "大耳狗"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -1010,7 +1225,8 @@
       "ips": [],
       "brands": [
         "GSC"
-      ]
+      ],
+      "productKeywords": []
     },
     {
       "sourceId": "amnibus",
@@ -1025,7 +1241,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "全职猎人"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1040,7 +1259,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "GANGSTA."
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1055,7 +1277,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "莲之空女学院"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1070,7 +1295,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "玩偶游戏"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1085,7 +1313,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "夏目友人帐"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1100,7 +1331,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "滑头鬼之孙 亚克力立牌",
+        "滑头鬼之孙"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1115,7 +1350,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "乐园追放 心之共鸣 亚克力立牌",
+        "乐园追放 心之共鸣"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1130,7 +1369,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "侦探已经死了"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -1145,7 +1387,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1104/resize/d42572-1104-388624412aacaf025ac6-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ネココネ"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1160,7 +1405,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "SERVAMP"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1175,7 +1423,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "天幕的加德加尔 徽章",
+        "天幕的加德加尔"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1190,7 +1442,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "FX战士久留美"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1205,7 +1460,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "赛车初音 桌垫",
+        "赛车初音"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1220,7 +1479,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "无头骑士异闻录×2 徽章",
+        "无头骑士异闻录×2"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -1235,6 +1498,10 @@
       ],
       "brands": [
         "万代"
+      ],
+      "productKeywords": [
+        "奥特曼 服饰",
+        "奥特曼"
       ]
     },
     {
@@ -1250,7 +1517,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "被赠与的未来"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1265,7 +1535,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "魔道祖师"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1280,7 +1553,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "佐贺偶像是传奇 徽章",
+        "佐贺偶像是传奇"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1295,7 +1572,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "石纪元 亚克力立牌",
+        "石纪元"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1310,7 +1591,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "金牌得主 签绘板",
+        "金牌得主"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1325,7 +1610,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "防风少年 徽章",
+        "防风少年"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1340,7 +1629,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "帝一之国 亚克力立牌",
+        "帝一之国"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -1354,7 +1647,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "奥利巴 入浴剂",
+        "奥利巴"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1369,7 +1666,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ハレルヤベイビー 徽章",
+        "ハレルヤベイビー"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1384,7 +1685,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "星之瞳的剪影",
+        "银色和声"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1399,7 +1704,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "家庭教师 腕表",
+        "家庭教师"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1414,7 +1723,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "#ゾンビさがしてます 亚克力标记挂件",
+        "#ゾンビさがしてます"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1429,7 +1742,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Re:从零开始的异世界生活"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1444,7 +1760,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "晚安，布布"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1459,7 +1778,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "BLACK TORCH 亚克力立牌",
+        "BLACK TORCH"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1474,7 +1797,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "古立特宇宙 腕表",
+        "古立特宇宙"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1489,7 +1816,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "落第贤者的学院无双 徽章",
+        "落第贤者的学院无双"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1504,7 +1835,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "守护甜心"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1519,7 +1853,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "轻音少女"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -1535,7 +1872,11 @@
       "brands": [
         "GSC"
       ],
-      "thumbnail": "https://prtimes.jp/i/42572/1091/resize/d42572-1091-070ee3271eec34305d12-5.jpg"
+      "thumbnail": "https://prtimes.jp/i/42572/1091/resize/d42572-1091-070ee3271eec34305d12-5.jpg",
+      "productKeywords": [
+        "蔚蓝档案 Kei 黏土人",
+        "蔚蓝档案 Kei"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1550,7 +1891,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "乐园追放 心之共鸣 服饰",
+        "乐园追放 心之共鸣"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1565,7 +1910,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "魔法使之夜"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1580,7 +1928,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "想吃掉我的非人少女"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -1594,7 +1945,8 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "bandai",
@@ -1608,7 +1960,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "面包超人 童装",
+        "面包超人"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -1624,7 +1980,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "thumbnail": "https://prtimes.jp/i/37629/774/resize/d37629-774-dfe0a583d70d389348d8-0.jpg"
+      "thumbnail": "https://prtimes.jp/i/37629/774/resize/d37629-774-dfe0a583d70d389348d8-0.jpg",
+      "productKeywords": [
+        "双子星"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1639,7 +1998,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "魔女之旅 服饰",
+        "魔女之旅"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1654,7 +2017,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "古立特宇宙"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1669,7 +2035,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "弹丸论破"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1684,7 +2053,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "#ゾンビさがしてます"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1699,7 +2071,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "GROTESQQQUE"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1714,7 +2089,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Groove Coaster 亚克力立牌",
+        "Groove Coaster"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1729,7 +2108,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "坂本日常"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1744,7 +2126,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "天使怪盗 亚克力立牌",
+        "天使怪盗"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1759,7 +2145,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "钻石王牌 actII"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -1773,7 +2162,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "心跳回忆 Girl's Side 3rd Story"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1790,7 +2182,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我推的孩子 徽章",
+        "我推的孩子"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1805,7 +2201,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "干物妹！小埋R 徽章",
+        "干物妹！小埋R"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1820,7 +2220,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京喰种",
+        "东京喰种:re"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1835,7 +2239,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "落第贤者的学院无双"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1850,7 +2257,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "千岁同学在波子汽水瓶内"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1865,7 +2275,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "游戏人生 ZERO"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1880,7 +2293,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "夏目友人帐"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1895,7 +2311,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "乐园追放 心之共鸣"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1910,7 +2329,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "家庭教师"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -1925,6 +2347,10 @@
       ],
       "brands": [
         "万代"
+      ],
+      "productKeywords": [
+        "高达 T恤",
+        "高达"
       ]
     },
     {
@@ -1939,7 +2365,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者",
+        "东京复仇者 UNLIMITED"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -1954,7 +2384,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "梦色糕点师"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -1968,7 +2401,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "王者基多拉 腕表",
+        "王者基多拉"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -1984,7 +2421,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达SEED FREEDOM 钱包",
+        "高达SEED FREEDOM"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -1999,7 +2440,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1097/resize/d42572-1097-d446f9bc7f6fbc7bb2c1-4.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "VALKYRIE TUNE"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2014,7 +2458,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "佐贺偶像是传奇 徽章",
+        "佐贺偶像是传奇"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2029,7 +2477,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "青春猪头少年不会梦到挚友 服饰",
+        "青春猪头少年不会梦到挚友"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2044,7 +2496,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "石纪元 服饰",
+        "石纪元"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2059,7 +2515,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "荔枝☆光俱乐部"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2074,7 +2533,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "某科学的超电磁炮T 服饰",
+        "某科学的超电磁炮T"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -2091,7 +2554,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/773/resize/d37629-773-0ef720a859c17913f2be-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "奇先生妙小姐"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2106,7 +2572,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "请问您今天要来点兔子吗"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -2121,7 +2590,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/1095/resize/d42572-1095-e196b266045002d00b97-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地狱乐"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2136,7 +2608,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "诈欺游戏 亚克力立牌",
+        "诈欺游戏"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2151,7 +2627,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "来自深渊 觉醒的神秘"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2166,7 +2645,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "某暗部的少女共栖 徽章",
+        "某暗部的少女共栖"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2182,6 +2665,10 @@
       "brands": [
         "AMNIBUS",
         "ARMABIANCA"
+      ],
+      "productKeywords": [
+        "银魂 徽章",
+        "银魂"
       ]
     },
     {
@@ -2197,7 +2684,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "虹咲学园偶像同好会 徽章",
+        "虹咲学园偶像同好会"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2212,7 +2703,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "魔法少女育成计划 restart 亚克力立牌",
+        "魔法少女育成计划 restart"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2227,7 +2722,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "黑礁"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2242,7 +2740,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "七色星露"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2257,7 +2758,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "七色星露 徽章",
+        "七色星露"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2274,7 +2779,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "葬送的芙莉莲"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2289,7 +2797,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MILGRAM"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -2305,7 +2816,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "thumbnail": "https://prtimes.jp/i/37629/772/resize/d37629-772-f67545b13979f9513036-0.png"
+      "thumbnail": "https://prtimes.jp/i/37629/772/resize/d37629-772-f67545b13979f9513036-0.png",
+      "productKeywords": [
+        "库洛米"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -2319,7 +2833,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者",
+        "东京复仇者 UNLIMITED"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2334,7 +2852,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MILGRAM",
+        "ミニグラム"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2349,7 +2871,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "莉可丽丝"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2363,7 +2888,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "装甲核心6 境界天火"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2379,7 +2907,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "闪光的哈萨维"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2395,7 +2926,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达SEED FREEDOM"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2410,7 +2944,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Re:从零开始的异世界生活"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2424,7 +2961,8 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "amnibus",
@@ -2439,7 +2977,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "侦探已经死了"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2454,7 +2995,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "碧蓝航线"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2469,7 +3013,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "夏目友人帐"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2484,7 +3031,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "阴晴不定大哥哥"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2499,7 +3049,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Summer Pockets"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2515,7 +3068,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 T恤",
+        "高达"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2530,7 +3087,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "主播女孩重度依赖"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2545,7 +3105,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "BLACK TORCH"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2560,7 +3123,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "在超市后门吸烟的二人 徽章",
+        "在超市后门吸烟的二人"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2576,7 +3143,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -2593,7 +3163,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/770/resize/d37629-770-026054406fe1b4684fa0-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "三丽鸥派对乐园"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2609,7 +3182,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 帆布包",
+        "高达"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -2626,7 +3203,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/771/resize/d37629-771-49d03b002e51685ebfb0-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2641,7 +3221,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "偶像梦幻祭"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2656,7 +3239,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凸变英雄X 拍立得照片",
+        "凸变英雄X"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2672,7 +3259,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 T恤",
+        "高达"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2687,7 +3278,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "BANANA FISH"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2702,7 +3296,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 徽章",
+        "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2716,7 +3314,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "卡乐比薯条 配饰",
+        "卡乐比薯条"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2731,7 +3333,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "写らナイんです"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2747,7 +3352,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "阿姆罗·雷 项链",
+        "捷多·亚希塔 项链"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2762,7 +3371,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "防风少年"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2777,7 +3389,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "尼尔：自动人形 Ver1.1a"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2792,7 +3407,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "佐贺偶像是传奇 徽章",
+        "佐贺偶像是传奇"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2807,7 +3426,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "守护甜心 徽章",
+        "守护甜心"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2824,7 +3447,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "文豪野犬 汪！2"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2839,7 +3465,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Love Live！Superstar 亚克力立牌",
+        "Love Live！Superstar"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2854,7 +3484,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "忍者乱太郎"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2870,7 +3503,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 服饰",
+        "高达"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2885,7 +3522,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "彩虹社"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2900,7 +3540,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "坂本日常"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2915,7 +3558,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "SERVAMP"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2931,7 +3577,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "捷多·亚希塔 飞行夹克",
+        "高达ZZ"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -2947,7 +3597,11 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "阿姆罗·雷 飞行夹克",
+        "阿姆罗·雷"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -2962,7 +3616,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "伊藤润二 Maniac"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -2976,7 +3633,8 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "amnibus",
@@ -2991,7 +3649,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "帝一之国"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3006,7 +3667,10 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "入间同学入魔了"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -3022,7 +3686,10 @@
       "brands": [
         "万代"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达"
+      ]
     },
     {
       "sourceId": "amnibus",
@@ -3037,7 +3704,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "春夏秋冬代行者 春之舞 徽章",
+        "春夏秋冬代行者 春之舞"
+      ]
     },
     {
       "sourceId": "bandai",
@@ -3052,7 +3723,8 @@
         "万代"
       ],
       "thumbnail": "https://prtimes.jp/i/55569/1026/resize/d55569-1026-b2b52aeb2fba841fa51b-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "amnibus",
@@ -3067,7 +3739,11 @@
         "AMNIBUS",
         "ARMABIANCA"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "少女☆歌剧 Revue Starlight 亚克力立牌",
+        "少女☆歌剧 Revue Starlight"
+      ]
     },
     {
       "sourceId": "amnibus",
