@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-11-30T01:00:02Z",
+  "syncedAt": "2026-11-30T01:00:29Z",
   "health": [
     {
       "id": "gsc",
@@ -11223,7 +11223,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/696/resize/d37629-696-9bfe4820127be43618c8-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Fragaria Memories",
+        "Fragaria Memories Color of Wishes"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11240,7 +11244,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/695/resize/d37629-695-19acac13748b597edb4b-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米",
+        "美乐蒂"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11255,7 +11263,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/953/resize/d42572-953-45b11757ebf60965a227-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "KANADE 原声带",
+        "KANADE"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11270,7 +11282,8 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/948/resize/d42572-948-411bd302999d95e7d377-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -11285,7 +11298,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/951/resize/d42572-951-b7feaf5697ec34f5c1ea-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地狱乐"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11300,7 +11316,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/936/resize/d42572-936-638e3c4c45b1a5d4811c-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "渚 黏土人",
+        "蔚蓝档案 渚"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11317,7 +11337,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/694/resize/d37629-694-a9795749413c491775cf-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11334,7 +11357,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/693/resize/d37629-693-35cefb11f389a783068b-14.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11348,7 +11374,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者 UNLIMITED",
+        "东京复仇者 万圣节特别节目2025"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11365,7 +11395,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/692/resize/d37629-692-2bb41f038178bf616c89-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -11380,7 +11411,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/943/resize/d42572-943-7439e1e5a425d43d3ba7-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "猫娘乐园"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11397,7 +11431,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/690/resize/d37629-690-83b1eacf084b0b38e90b-10.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11414,7 +11451,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/691/resize/d37629-691-b7993265d4eb1179a087-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -11429,7 +11467,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/942/resize/d42572-942-48271b724bd43e31ffb6-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地狱乐",
+        "パラバト解体新書"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11443,7 +11485,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "蔚蓝档案 手办",
+        "蔚蓝档案"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11457,7 +11503,8 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -11474,7 +11521,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/688/resize/d37629-688-e916ba4db8e4b3988f31-3.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "美乐蒂",
+        "库洛米"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11491,7 +11542,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/687/resize/d37629-687-8530bc3f5ab46c9e6f14-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -11508,7 +11560,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/686/resize/d37629-686-4e52cba3a0c2972e2f98-11.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11523,7 +11578,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/939/resize/d42572-939-ddef218123e3a16effe9-10.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "KANADE"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11537,7 +11595,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "蔚蓝档案 手办",
+        "蔚蓝档案"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11554,7 +11616,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/685/resize/d37629-685-ef3ac6df6cacf74cbdb4-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "JOCHUM",
+        "スーパー☆ハピハピ"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11568,7 +11634,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "光·遇 手办",
+        "光·遇"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11582,7 +11652,10 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Dark Auction"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11597,7 +11670,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/923/resize/d42572-923-b919cfd4326a38dd5bdd-6.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "花凛 黏土人",
+        "蔚蓝档案 花凛"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11614,7 +11691,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/684/resize/d37629-684-a0fc0fdd726adb5bb0f9-6.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11628,7 +11708,8 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -11645,7 +11726,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/683/resize/d37629-683-770b35651bd669729f81-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11660,7 +11744,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/930/resize/d42572-930-bcf8539ed4dff88f8682-4.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "桃乐丝 比例手办",
+        "胜利女神妮姬 桃乐丝"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11675,7 +11763,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/931/resize/d42572-931-967a7b780aee07616951-9.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "初音未来 黏土人",
+        "初音未来"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11692,7 +11784,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/682/resize/d37629-682-bad5a176020e9deede57-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "CoComelon"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11706,7 +11801,8 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -11723,7 +11819,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/681/resize/d37629-681-188b81490180b3f0dc5d-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "JOCHUM"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11738,7 +11837,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/925/resize/d42572-925-d10300ed1d341069de6b-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东北豆吉 表情配件",
+        "东北豆吉"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11755,7 +11858,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/680/resize/d37629-680-3c326702dca79d8b761a-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -11770,7 +11874,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/926/resize/d42572-926-42e70ee9408cf5e02826-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "KANADE"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11785,7 +11892,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/924/resize/d42572-924-61cc61a010bdef70a813-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "猫娘乐园"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11802,7 +11912,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/679/resize/d37629-679-5acf5005121ec6d4eb59-3.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11816,7 +11929,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "白子＊恐怖 比例手办",
+        "蔚蓝档案 白子＊恐怖"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11833,7 +11950,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/678/resize/d37629-678-81405fe1ad76f045ddcc-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11850,7 +11970,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/676/resize/d37629-676-b8171255b194fd2312f6-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "がおぱわるぅ"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11867,7 +11990,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/675/resize/d37629-675-e061674c578d733c4497-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "JOCHUM",
+        "めざましどようび"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11881,7 +12008,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "青木美沙子 人偶",
+        "Harmonia bloom"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11898,7 +12029,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/674/resize/d37629-674-309aadd351a3c43c45ee-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -11912,7 +12044,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "日向翔阳 黏土人",
+        "日向翔阳"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11926,7 +12062,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "初音未来 黏土人",
+        "初音未来"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11940,7 +12080,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "日奈 比例手办",
+        "蔚蓝档案 日奈"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -11957,7 +12101,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/673/resize/d37629-673-bbfc432cac285bc534db-18.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "大耳狗"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -11972,7 +12119,8 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/912/resize/d42572-912-4c24af6c6f3963ce914b-1.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -11989,7 +12137,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/671/resize/d37629-671-41f6160b2ea833eeb745-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12006,7 +12157,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/670/resize/d37629-670-e55a795a64be8ff6d2bd-2.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "美乐蒂",
+        "库洛米"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12021,7 +12176,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/914/resize/d42572-914-304150bf9bb863317688-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "佳代子 黏土人",
+        "蔚蓝档案 佳代子"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12038,7 +12197,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/668/resize/d37629-668-3a0260ac6a44ddc3a872-4.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12052,7 +12212,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "VALKYRIE TUNE 拼装模型",
+        "VALKYRIE TUNE"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12068,7 +12232,11 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米",
+        "美乐蒂"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12085,7 +12253,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/667/resize/d37629-667-4ad2d3179a08529e881e-14.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "花丸幽灵"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12101,7 +12272,11 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "美乐蒂与酷洛米",
+        "Kawaii (Prod. Gen Hoshino)"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12117,7 +12292,11 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "美乐蒂",
+        "库洛米"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12134,7 +12313,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/662/resize/d37629-662-fd4531f0341cf4faff2c-10.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "布丁狗",
+        "酷企鹅"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12151,7 +12334,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/661/resize/d37629-661-b60c1692f94a87428178-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12167,7 +12351,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "葬送的芙莉莲 人偶",
+        "葬送的芙莉莲"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12182,7 +12370,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/903/resize/d42572-903-a37142af91f528ebeb00-6.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "蔚蓝档案 时 黏土人",
+        "蔚蓝档案 时"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12196,7 +12388,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者",
+        "东京复仇者 UNLIMITED"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12211,7 +12407,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/910/resize/d42572-910-0943817b2063d4a49c3d-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "KANADE"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12226,7 +12425,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/908/resize/d42572-908-ad54337da964e7fef6be-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地狱乐"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12240,7 +12442,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "VALKYRIE TUNE 拼装模型",
+        "VALKYRIE TUNE"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12255,7 +12461,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/904/resize/d42572-904-55b2db05cfa10e9cc020-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "猫娘乐园"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12270,7 +12479,8 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/894/resize/d42572-894-93cc5ea572a80e6db01f-14.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12284,7 +12494,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "阿露 比例手办",
+        "蔚蓝档案 阿露"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12299,7 +12513,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/905/resize/d42572-905-0ceac9f57daaf9ae4f78-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "猫娘乐园",
+        "Cute Domination"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12314,7 +12532,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/906/resize/d42572-906-306cb2bba9d6457249f1-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "KANADE"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12328,7 +12549,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地狱乐",
+        "猫娘乐园"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12344,7 +12569,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "美乐蒂与酷洛米"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12358,7 +12586,10 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Dark Auction"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12372,7 +12603,8 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12387,7 +12619,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/898/resize/d42572-898-a5776acda9277fc758cc-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "拉面赤猫"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12402,7 +12637,8 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/883/resize/d42572-883-04190996adba8e5a1365-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12416,7 +12652,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "忧伤马戏团 人偶",
+        "忧伤马戏团"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12431,7 +12671,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/895/resize/d42572-895-7d0cc25fc772759d4405-9.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "妮姬 灰姑娘 可动手办",
+        "妮姬 灰姑娘"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12448,7 +12692,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/896/resize/d42572-896-01d96cffa63e254b8eb6-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "间谍过家家 阿尼亚",
+        "阿尼亚"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12463,7 +12711,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/890/resize/d42572-890-e9687dc8fa1b739bbdd6-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "拉面赤猫"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12478,7 +12729,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/893/resize/d42572-893-f247eef506f78891ad7a-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "KANADE"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12496,7 +12750,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/656/resize/d37629-656-3ac0d78bf417882a0f8f-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "吉伊卡哇 三丽鸥",
+        "吉伊卡哇"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12511,7 +12769,8 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/881/resize/d42572-881-50339bcbcb7584ce9b10-1.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12526,7 +12785,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/880/resize/d42572-880-fecc5be1fe7c1ff8ef56-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "纱织 黏土人",
+        "蔚蓝档案 纱织"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12541,7 +12804,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/886/resize/d42572-886-d8f511a347648f531bde-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "赛车初音 表情配件",
+        "赛车初音"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12555,7 +12822,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "犬夜叉 人偶",
+        "犬夜叉"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12572,7 +12843,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/654/resize/d37629-654-1421242900eb2846d4b0-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12586,7 +12858,8 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12600,7 +12873,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "亚子 比例手办",
+        "蔚蓝档案 亚子"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12614,7 +12891,8 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -12631,7 +12909,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/653/resize/d37629-653-fb3b05d863b617664559-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Fragaria Memories"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12648,7 +12929,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/652/resize/d37629-652-44ed7257919458535d08-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12663,7 +12945,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/874/resize/d42572-874-26c7394395f7af63b97f-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "犬夜叉",
+        "杀生丸"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12680,7 +12966,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/651/resize/d37629-651-29ffab2a53deae15a080-1.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -12697,7 +12984,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/650/resize/d37629-650-b15b82d0f717b584b05a-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -12713,7 +13001,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "花丸幽灵"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12730,7 +13021,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/871/resize/d42572-871-7d9ade6c044c631bea79-4.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我妻善逸",
+        "嘴平伊之助"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12747,7 +13042,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/647/resize/d37629-647-ed641fa3040766e7ad77-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "がおぱわるぅ"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12764,7 +13062,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/646/resize/d37629-646-ea41e14f13bcdc691818-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12778,7 +13077,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "角落生物 人偶",
+        "角落生物"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12795,7 +13098,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/645/resize/d37629-645-bdaf317dc1055f705cb7-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12810,7 +13114,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/869/resize/d42572-869-c83749cb9d79418a73e7-1.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "阿尔托莉雅",
+        "FGO 阿尔托莉雅"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12824,7 +13132,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "少女发动机 可动手办",
+        "少女发动机"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12838,7 +13150,10 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "KANADE"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12852,7 +13167,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地狱乐",
+        "猫娘乐园"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12867,7 +13186,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/865/resize/d42572-865-b3a0db2d65e5f9d6a76c-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "缇宝 手办",
+        "崩坏：星穹铁道 缇宝"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12882,7 +13205,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/864/resize/d42572-864-eb74b12679fc9309e379-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "砂金 黏土娃",
+        "星穹铁道 砂金"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12896,7 +13223,10 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地狱乐"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12911,7 +13241,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/860/resize/d42572-860-68ce1b8d34a88e0ab808-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "苏枋隼飞 黏土人",
+        "防风少年 苏枋隼飞"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12926,7 +13260,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/857/resize/d42572-857-89c2b517c64e9f4b7bc1-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "初音未来 黏土人",
+        "初音未来"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12943,7 +13281,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/644/resize/d37629-644-e42d6fe1f47bb120f082-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -12958,7 +13297,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/856/resize/d42572-856-12d4c276f7aa37899a27-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "初音未来 表情配件",
+        "初音未来 黏土人"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -12972,7 +13315,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "樱花未来 人偶",
+        "樱花未来"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -12988,7 +13335,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "月刊草莓新闻"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13005,7 +13355,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/641/resize/d37629-641-4c74bd79b864fab19fb7-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "大耳狗"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -13019,7 +13372,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "奥伯龙 人偶",
+        "FGO 奥伯龙"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -13034,7 +13391,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/854/resize/d42572-854-6550a7c7c533c3bd1551-4.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "布兰 比例手办",
+        "胜利女神妮姬 布兰"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13050,7 +13411,8 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13067,7 +13429,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/639/resize/d37629-639-04d94d86c52bb495cff0-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -13082,7 +13445,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/852/resize/d42572-852-20a2f7b91deda42c3ad3-7.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "一文字则宗 黏土人",
+        "刀剑乱舞 一文字则宗"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13099,7 +13466,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/638/resize/d37629-638-7f64b698ace97d1e57bc-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "三丽鸥 考拉饼干"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -13114,7 +13484,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/849/resize/d42572-849-69958e0767a19015a42c-1.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "日奈 黏土人",
+        "蔚蓝档案 日奈"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -13129,7 +13503,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/851/resize/d42572-851-fdf13609f8c8bf06fb27-3.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "尼禄 黏土人",
+        "魔法使的约定 尼禄"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13146,7 +13524,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/637/resize/d37629-637-037050c149b333dbb37c-16.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "人鱼汉顿"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -13161,7 +13542,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/846/resize/d42572-846-62038310c7f755b421b5-5.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "雪未来 黏土人",
+        "雪未来"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13178,7 +13563,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/636/resize/d37629-636-54002274f17bec3fe79e-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -13193,7 +13579,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/850/resize/d42572-850-80620547d34c39ea1d0b-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "甲府事件外星人 拼装模型",
+        "甲府事件外星人"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13210,7 +13600,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/635/resize/d37629-635-98f46d58cae0ffc6159b-5.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米",
+        "美乐蒂"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -13224,7 +13618,11 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "塞巴斯蒂安 人偶",
+        "黑执事 塞巴斯蒂安"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -13239,7 +13637,11 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/841/resize/d42572-841-82a93d7003df55f08810-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "胆大党 小桃 黏土人",
+        "胆大党 厄卡伦 黏土人"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -13253,7 +13655,8 @@
       "brands": [
         "GSC"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "gsc",
@@ -13268,7 +13671,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/843/resize/d42572-843-987b563ce535e7229331-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13285,7 +13691,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/634/resize/d37629-634-2080df7a1e639169fad8-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "花丸幽灵"
+      ]
     },
     {
       "sourceId": "gsc",
@@ -13300,7 +13709,10 @@
         "GSC"
       ],
       "thumbnail": "https://prtimes.jp/i/42572/842/resize/d42572-842-359e5a1fcf90d76ab16f-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "猫娘乐园"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13317,7 +13729,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/633/resize/d37629-633-2226c4fa3bbaefb26a2b-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13334,7 +13747,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/631/resize/d37629-631-996154c4df69add9f183-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13351,7 +13765,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/629/resize/d37629-629-2cc1a9ccffa483f9750c-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13368,7 +13783,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/630/resize/d37629-630-fac5fefbf1bfc8b9b9bb-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Hapidanbui"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13384,7 +13802,11 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米",
+        "美乐蒂"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13401,7 +13823,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/627/resize/d37629-627-48110e0a01014f1da4f6-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米",
+        "美乐蒂"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13418,7 +13844,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/626/resize/d37629-626-8689f54c740d573ba891-6.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "三丽鸥 森永饼干"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13435,7 +13864,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/625/resize/d37629-625-cb9eab13811dfb3a72b0-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "美乐蒂"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13452,7 +13884,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/624/resize/d37629-624-fd96d1ae51f2151ff557-1.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "JOCHUM"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13469,7 +13904,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/623/resize/d37629-623-fa1544edbd0d127d02d3-14.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13486,7 +13922,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/622/resize/d37629-622-47f60c592012d01974d3-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "三丽鸥 不二家棒棒巧克力"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13503,7 +13942,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/621/resize/d37629-621-9675d82615b17af6cc8a-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13520,7 +13960,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/620/resize/d37629-620-9ab9b779481a0688ff26-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13537,7 +13978,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/619/resize/d37629-619-0435744d26ac4c3f275f-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13554,7 +13996,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/617/resize/d37629-617-92305d259cef295b1f37-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米",
+        "美乐蒂"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13571,7 +14017,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/616/resize/d37629-616-fcc363c6ee96d36fc250-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13588,7 +14037,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/615/resize/d37629-615-fb19c71c52f81ab3a578-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Fragaria Memories",
+        "Fragaria Memories～纯真的结～"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13605,7 +14058,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/614/resize/d37629-614-85fcd0c21939b5c6b597-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Yes！光之美少女5GoGo"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13622,7 +14078,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/613/resize/d37629-613-23ade3cb6210d182be20-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13638,7 +14095,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13656,7 +14116,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/611/resize/d37629-611-124b00a0eb5643510aae-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我推的孩子"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13673,7 +14136,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/610/resize/d37629-610-53a013b096f3edb42cc8-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13690,7 +14156,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/609/resize/d37629-609-7ea59735acb9dff119cc-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13706,7 +14175,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "奇先生妙小姐"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13723,7 +14195,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/605/resize/d37629-605-f9f2188dacae5ff53fd6-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "库洛米"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13739,7 +14214,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "奇先生妙小姐"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13755,7 +14233,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13772,7 +14253,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/602/resize/d37629-602-2ca03f4faddbdf91ae3f-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "大耳狗"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13789,7 +14273,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/601/resize/d37629-601-5009d0dbf837273b4240-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "JOCHUM"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13805,7 +14292,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "大耳狗"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13821,7 +14311,11 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Fragaria Memories 挂件",
+        "Fragaria Memories"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13838,7 +14332,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/599/resize/d37629-599-344ff6f90d2ad69e3fb8-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13855,7 +14352,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/597/resize/d37629-597-5ef195ae5554daea01da-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13872,7 +14370,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/596/resize/d37629-596-32bccbaf8b7cc8d3c3e7-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13888,7 +14387,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13905,7 +14407,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/593/resize/d37629-593-639ac39c875373bc23d4-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13921,7 +14424,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13938,7 +14444,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/591/resize/d37629-591-8f7167611012f5f1330d-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13955,7 +14462,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/590/resize/d37629-590-b0c15c3876ae1d6b9bcf-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -13972,7 +14480,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/589/resize/d37629-589-d900d3ba00079a5de832-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "大耳狗"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -13989,7 +14500,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/588/resize/d37629-588-06b4dbbd253b179e52c0-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫 毛绒玩偶",
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14006,7 +14521,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/587/resize/d37629-587-ad08bf3536117fb76163-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14023,7 +14539,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/586/resize/d37629-586-52ea78294acbba161903-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14039,7 +14556,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "がおぱわるぅ"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14056,7 +14576,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/584/resize/d37629-584-8f0017774593177fa945-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14073,7 +14594,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/582/resize/d37629-582-17d328a9edd5d0b27164-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "大耳狗",
+        "帕恰狗"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14090,7 +14615,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/583/resize/d37629-583-e4ce6518a00df415d04e-1.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14107,7 +14635,11 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/581/resize/d37629-581-37f1bcd5ecce9a2fbd7a-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫",
+        "恐龙弗兰基"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14123,7 +14655,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "JOCHUM"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14139,7 +14674,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "にゃんたじあ！"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14155,7 +14693,11 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "大耳狗",
+        "帕恰狗"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14172,7 +14714,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/577/resize/d37629-577-d4af4501f36af18641f1-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14188,7 +14731,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Fragaria Memories"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14204,7 +14750,11 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "JOCHUM",
+        "めざましどようび"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14220,7 +14770,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "帕恰狗"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14236,7 +14789,8 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14252,7 +14806,8 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14268,7 +14823,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14284,7 +14842,8 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14301,7 +14860,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/569/resize/d37629-569-b29c21f85d681c601ca5-0.png",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14317,7 +14877,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14334,7 +14897,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/567/resize/d37629-567-2bb50b1b7496d5122ddd-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14351,7 +14917,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/564/resize/d37629-564-486a100115967c1ec6d2-3.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14367,7 +14934,8 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14383,7 +14951,8 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14399,7 +14968,8 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14415,7 +14985,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14432,7 +15005,8 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/559/resize/d37629-559-3d40ee09b9ceaa771081-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14448,7 +15022,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Fragaria Memories"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14464,7 +15041,8 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14480,7 +15058,8 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14497,7 +15076,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/553/resize/d37629-553-d96aaf01bc75c02ed88d-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "三丽鸥 おっとっと"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14513,7 +15095,8 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14530,7 +15113,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/551/resize/d37629-551-ff9c66ceb28c65e2201b-1.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "凯蒂猫"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14546,7 +15132,11 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "岩崎知弘 贺卡",
+        "岩崎知弘"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14562,7 +15152,8 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": []
     },
     {
       "sourceId": "sanrio",
@@ -14578,7 +15169,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "帕恰狗"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14594,7 +15188,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ぺたぺたみにりあん"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14611,7 +15208,10 @@
         "三丽鸥"
       ],
       "thumbnail": "https://prtimes.jp/i/37629/543/resize/d37629-543-834d273927776cf15492-0.jpg",
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "SWIMMER 三丽鸥"
+      ]
     },
     {
       "sourceId": "sanrio",
@@ -14627,7 +15227,10 @@
       "brands": [
         "三丽鸥"
       ],
-      "translation": "GPT 翻译"
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "大耳狗"
+      ]
     }
   ]
 }
