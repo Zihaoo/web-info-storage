@@ -1,33 +1,316 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-11-30T01:00:29Z",
+  "syncedAt": "2026-12-01T00:59:17Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-11-30T00:57:04.442Z",
-      "success": "2026-11-30T00:57:04.442Z",
+      "attempt": "2026-12-01T00:58:31.889Z",
+      "success": "2026-12-01T00:58:31.889Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-11-30T00:57:04.442Z",
-      "success": "2026-11-30T00:57:04.442Z",
+      "attempt": "2026-12-01T00:58:31.889Z",
+      "success": "2026-12-01T00:58:31.889Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-11-30T00:57:04.442Z",
-      "success": "2026-11-30T00:57:04.442Z",
+      "attempt": "2026-12-01T00:58:31.889Z",
+      "success": "2026-12-01T00:58:31.889Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-11-30T00:57:04.442Z",
-      "success": "2026-11-30T00:57:04.442Z",
+      "attempt": "2026-12-01T00:58:31.889Z",
+      "success": "2026-12-01T00:58:31.889Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "gsc",
+      "title": "电视动画《拉面赤猫》官方游戏「ニャンステ」迎来两周年，大型更新加入新店员",
+      "originalTitle": "TVアニメ『ラーメン赤猫』公式ゲーム”ニャンステ”おかげさまで2周年！新規従業員を加えて大型リニューアル！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001107.000042572.html",
+      "publishedAt": "2026-11-30T11:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "GSC"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "拉面赤猫"
+      ]
+    },
+    {
+      "sourceId": "gsc",
+      "title": "电视动画《东京复仇者》新作手游《东京复仇者 UNLIMITED》全球版上线，开服纪念特别活动同步举行",
+      "originalTitle": "TVアニメ『東京リベンジャーズ 』新作スマ-トフォンゲーム『東京リベンジャーズUNLIMITED（アンリベ）』が全世界版のサービスを開始！リリース記念特別キャンペーンも開催中！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001109.000042572.html",
+      "publishedAt": "2026-11-30T10:00:01.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "GSC"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "东京复仇者 UNLIMITED",
+        "东京复仇者"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《都市传说解体中心》与「カラオケの鉄人」的联名周边在 AMNIBUS 开放预订",
+      "originalTitle": "『都市伝説解体センター』×「カラオケの鉄人」のコラボレーションアイテムの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009879.000016064.html",
+      "publishedAt": "2026-11-30T04:06:22.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "都市传说解体中心"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动画《Virgin Punk》周边在 AMNIBUS 开放预订，包括印有先导视觉图的复古做旧连帽卫衣（后接帽款）和随机剧照哑光徽章",
+      "originalTitle": "アニメ「ヴァージン・パンク」のティザービジュアル 後付けヴィンテージ加工パーカー、トレーディング場面写マット缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009888.000016064.html",
+      "publishedAt": "2026-11-30T03:28:03.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Virgin Punk 连帽卫衣",
+        "Virgin Punk 徽章"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电影《GROTESQQQUE》与 AMNIBUS RECORDS 的联名周边等商品在 AMNIBUS 开放预订",
+      "originalTitle": "映画 『GROTESQQQUE-グロテスク-』×「AMNIBUS RECORDS」のコラボレーションアイテムなどの受注を開始！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009883.000016064.html",
+      "publishedAt": "2026-11-30T02:53:54.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "GROTESQQQUE"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《碧蓝航线》赛车女郎版等身挂画、随机亚克力卡等周边在 AMNIBUS 开放预订",
+      "originalTitle": "『アズールレーン』のレースクイーンver. 等身大タペストリー、レースクイーンver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009882.000016064.html",
+      "publishedAt": "2026-11-30T02:51:34.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "碧蓝航线 赛车女郎挂画",
+        "碧蓝航线 亚克力卡"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《闪电十一人 英雄们的胜利之路》王座主题全新绘图随机亚克力卡等周边开放预订",
+      "originalTitle": "『イナズマイレブン 英雄たちのヴィクトリーロード』のイナズマイレブン 英雄たちのヴィクトリーロード 描き下ろし 玉座ver. トレーディングアクリルカードなどの受注を開始！！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009878.000016064.html",
+      "publishedAt": "2026-11-30T02:40:29.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "闪电十一人 亚克力卡",
+        "闪电十一人"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《守护甜心！》主题穿戴甲在 AMNIBUS 开放预订",
+      "originalTitle": "『しゅごキャラ！』のモチーフネイルチップの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009877.000016064.html",
+      "publishedAt": "2026-11-30T01:48:06.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "守护甜心 穿戴甲",
+        "守护甜心"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动画《孤独摇滚！》与 EDWIN 的联名周边在 AMNIBUS 开放预订",
+      "originalTitle": "アニメ「ぼっち・ざ・ろっく！」×「EDWIN」のコラボレーションアイテムの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009887.000016064.html",
+      "publishedAt": "2026-11-30T01:45:08.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "孤独摇滚！"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "孤独摇滚 EDWIN",
+        "孤独摇滚"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《坂本日常》周边在 AMNIBUS 开放预订，包括采用全新和装回眸插画的随机亚克力立牌",
+      "originalTitle": "TVアニメ『SAKAMOTO DAYS』の描き下ろし 和装×振り向きver. トレーディングアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009889.000016064.html",
+      "publishedAt": "2026-11-30T01:42:47.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "坂本日常 亚克力立牌",
+        "坂本日常"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动画《孤独摇滚！》的土龙波奇毛衣在 AMNIBUS 开放预订",
+      "originalTitle": "アニメ「ぼっち・ざ・ろっく！」のツチノコぼっち セーターの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009890.000016064.html",
+      "publishedAt": "2026-11-30T01:40:11.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "孤独摇滚！"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "孤独摇滚 波奇毛衣",
+        "孤独摇滚"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《迷宫饭》线上抽奖开售",
+      "originalTitle": "TVアニメ「ダンジョン飯」オンラインくじが販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009891.000016064.html",
+      "publishedAt": "2026-11-30T01:38:47.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "迷宫饭"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《Re:从零开始的异世界生活》周边在 AMNIBUS 开放预订，包括仅收录骑士角色剧照的随机闪粉徽章",
+      "originalTitle": "『Re:ゼロから始める異世界生活』のトレーディング 騎士オンリー 場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009892.000016064.html",
+      "publishedAt": "2026-11-30T01:33:58.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Re从零开始的异世界生活 徽章",
+        "Re零 徽章"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《MILGRAM》周边在 AMNIBUS 开放预订，包括采用《ミニグラム》花园主题全新绘图的随机亚克力名牌",
+      "originalTitle": "『MILGRAM -ミルグラム-』の描き下ろし ミニグラム ガーデンver. トレーディングアクリルネームプレートなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009881.000016064.html",
+      "publishedAt": "2026-11-30T01:33:03.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MILGRAM 亚克力名牌",
+        "MILGRAM"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《驱魔少年》与 Noritake 联名的亚连·沃克杯碟套装在 AMNIBUS 开放预订",
+      "originalTitle": "『D.Gray-man』から「ノリタケ」とのコラボアイテム「ノリタケコラボ アレン・ウォーカー カップ&ソーサー」の受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009880.000016064.html",
+      "publishedAt": "2026-11-30T01:10:15.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "亚连沃克 杯碟",
+        "驱魔少年 亚连沃克"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "AMNIBUS 将在韩国 Anime X Game Festival 2026 的 ANIPLUS 展位发售电视动画《更衣人偶坠入爱河》第二季的人气周边",
