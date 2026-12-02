@@ -7,8 +7,13 @@ from urllib.request import Request, urlopen
 root = Path(__file__).resolve().parents[1] / "data/ip-brand-news"
 site = "https://ip-brand-daily-radar.dazzlingfir5.chatgpt.site"
 def api(route, method="GET"):
-    req = Request(site + "/api/" + route, method=method,
-                  headers={"User-Agent": "Mozilla/5.0"})
+    headers = {"User-Agent": "Mozilla/5.0"}
+    data = None
+    if route == "translate" and method == "POST":
+        headers["Content-Type"] = "application/json"
+        data = b"{}"
+    req = Request(site + "/api/" + route, data=data, method=method,
+                  headers=headers)
     with urlopen(req, timeout=60) as response:
         return json.load(response)
 def save(path, value):
