@@ -6,9 +6,12 @@ from urllib.request import Request, urlopen
 
 root = Path(__file__).resolve().parents[1] / "data/ip-brand-news"
 site = "https://ip-brand-daily-radar.dazzlingfir5.chatgpt.site"
-def api(route, method="GET"):
-    req = Request(site + "/api/" + route, method=method,
-                  headers={"User-Agent": "Mozilla/5.0"})
+def api(route, method="GET", data=None):
+    headers = {"User-Agent": "Mozilla/5.0"}
+    if data is not None:
+        headers["Content-Type"] = "application/json"
+    req = Request(site + "/api/" + route, data=data, method=method,
+                  headers=headers)
     with urlopen(req, timeout=60) as response:
         return json.load(response)
 def save(path, value):
@@ -19,7 +22,7 @@ if os.environ.get("INITIAL_FEED"):
 else:
     api("refresh", "POST")
     for _ in range(10):
-        if not api("translate", "POST").get("translated"):
+        if not api("translate", "POST", b"{}").get("translated"):
             break
     feed = api("feed")
 if not feed.get("articles") or not isinstance(feed.get("health"), list):
