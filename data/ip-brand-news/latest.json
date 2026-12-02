@@ -1,33 +1,163 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-01T00:59:17Z",
+  "syncedAt": "2026-12-02T01:02:26Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-01T00:58:31.889Z",
-      "success": "2026-12-01T00:58:31.889Z",
+      "attempt": "2026-12-02T01:01:51.749Z",
+      "success": "2026-12-02T01:01:51.749Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-01T00:58:31.889Z",
-      "success": "2026-12-01T00:58:31.889Z",
+      "attempt": "2026-12-02T01:01:51.749Z",
+      "success": "2026-12-02T01:01:51.749Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-01T00:58:31.889Z",
-      "success": "2026-12-01T00:58:31.889Z",
+      "attempt": "2026-12-02T01:01:51.749Z",
+      "success": "2026-12-02T01:01:51.749Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-01T00:58:31.889Z",
-      "success": "2026-12-01T00:58:31.889Z",
+      "attempt": "2026-12-02T01:01:51.749Z",
+      "success": "2026-12-02T01:01:51.749Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "thumbnail": "https://prtimes.jp/i/42572/1110/resize/d42572-1110-45b0159f23761a89c049-0.png",
+      "sourceId": "gsc",
+      "title": "nyalra 操刀的新作游戏《Holy_Denpa_Girl.cult》公布，在 INDIE Live Expo 首次亮相的先导预告片现已公开",
+      "originalTitle": "nyalra氏が手掛ける新作ゲーム「Holy_Denpa_Girl.cult」を発表INDIE Live Expoにて解禁されたティザーPVが公開中",
+      "url": "https://prtimes.jp/main/html/rd/p/000001110.000042572.html",
+      "publishedAt": "2026-12-01T13:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "GSC"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Holy_Denpa_Girl.cult"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《MILGRAM》确定在泰国 colleize 举办快闪活动",
+      "originalTitle": "タイにて『MILGRAM POPUP in colleize Thailand』の開催が決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009858.000016064.html",
+      "publishedAt": "2026-12-01T06:00:01.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MILGRAM"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《欢迎来到实力至上主义的教室》线上抽奖开售",
+      "originalTitle": "TVアニメ「ようこそ実力至上主義の教室へ」オンラインくじが販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009898.000016064.html",
+      "publishedAt": "2026-12-01T02:51:25.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "欢迎来到实力至上主义的教室",
+        "实教"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《钻石王牌 actII》第二季主题棒球在 AMNIBUS 开放预订",
+      "originalTitle": "TVアニメ『ダイヤのA actII -Second Season-』の野球ボールの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009894.000016064.html",
+      "publishedAt": "2026-12-01T01:49:15.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "钻石王牌 棒球",
+        "钻石王牌"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《梦色糕点师》与「カラオケの鉄人」推出特别联动，多款周边在 AMNIBUS 开放预订",
+      "originalTitle": "TVアニメ『夢色パティシエール』 × カラオケの鉄人 SPECIAL COLLABORATION　アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて各種アイテムの予約を開始！！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009897.000016064.html",
+      "publishedAt": "2026-12-01T01:39:55.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "梦色糕点师"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动画《主播女孩重度依赖》的超天酱闪亮绗缝托特包在 AMNIBUS 开放预订",
+      "originalTitle": "アニメ「NEEDY GIRL OVERDOSE」の超てんちゃん キラキラキルティングトートバッグの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009895.000016064.html",
+      "publishedAt": "2026-12-01T01:39:35.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "超天酱 托特包",
+        "主播女孩重度依赖 超天酱"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《高校舰队》剧场版的多功能双肩包、电子表和十周年纪念特大纪念章在 AMNIBUS 开放预订",
+      "originalTitle": "『劇場版 ハイスクール・フリート』の多機能バックパック、デジタルウオッチ、10周年記念 特大メダルの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009896.000016064.html",
+      "publishedAt": "2026-12-01T01:07:12.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高校舰队 双肩包",
+        "高校舰队 电子表"
+      ]
+    },
     {
       "sourceId": "gsc",
       "title": "电视动画《拉面赤猫》官方游戏「ニャンステ」迎来两周年，大型更新加入新店员",
