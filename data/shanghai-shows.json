@@ -135,9 +135,14 @@
       "venue": "上海 MAO Livehouse",
       "district": "黄浦区",
       "genre": "Hip-Hop",
-      "price": "单人票 158 元，VIP 票 278 元",
+      "price": "单人票 148 元，VIP 票 198 元",
       "sourceUrl": "https://www.showstart.com/event/316946",
-      "updates": []
+      "updates": [
+        {
+          "type": "票价调整：单人票由 158 元降至 148 元，VIP 票由 278 元降至 198 元",
+          "sourceUrl": "https://www.showstart.com/event/316946"
+        }
+      ]
     },
     {
       "id": "youngjack-shanghai-20261230",
@@ -309,6 +314,32 @@
       "genre": "R&B / 灵魂乐",
       "price": "早鸟票 168 元，全价票 188 元",
       "sourceUrl": "https://www.showstart.com/event/314967",
+      "updates": []
+    },
+    {
+      "id": "jon-steingard-shanghai-20261204",
+      "artist": "Jon Steingard",
+      "title": "Sold Out、Wildfire 原唱 Jon Steingard 2026 上海演唱会",
+      "date": "2026-12-04",
+      "time": "20:00",
+      "venue": "上海 MAO Livehouse",
+      "district": "黄浦区",
+      "genre": "欧美流行",
+      "price": "超级早鸟票 180 元，早鸟票 230 元，正价票 280 元，早鸟 VIP 票 480 元，VIP 票 580 元",
+      "sourceUrl": "https://www.showstart.com/event/302333",
+      "updates": []
+    },
+    {
+      "id": "street-fortune-shanghai-20270108",
+      "artist": "DJLP、野毛、3anDu、Alyway、迪诺 Dinosuperfast",
+      "title": "街头 fortune 说唱派对（丘比特主题巡演）上海站",
+      "date": "2027-01-08",
+      "time": "19:30",
+      "venue": "上海 MAO Livehouse",
+      "district": "黄浦区",
+      "genre": "Hip-Hop",
+      "price": "fortune 票 98 元，单人票 138 元，VIP 票 258 元",
+      "sourceUrl": "https://www.showstart.com/event/317349",
       "updates": []
     }
   ]
