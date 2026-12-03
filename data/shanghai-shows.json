@@ -341,6 +341,32 @@
       "price": "fortune 票 98 元，单人票 138 元，VIP 票 258 元",
       "sourceUrl": "https://www.showstart.com/event/317349",
       "updates": []
+    },
+    {
+      "id": "jason-yama-shanghai-20261210",
+      "artist": "江上青山 Jason Yama、桃子假象",
+      "title": "「蜀風雅飒喜やさしい」上海特别公演",
+      "date": "2026-12-10",
+      "time": "20:00",
+      "venue": "CAVE ART VENUE",
+      "district": "长宁区",
+      "genre": "R&B / 融合流行",
+      "price": "预售票 150 元，双人票 280 元，现场票 180 元，VIP 票 298 元",
+      "sourceUrl": "https://www.luuvlabel.com/jiangshangqingshan",
+      "updates": []
+    },
+    {
+      "id": "man-on-fire-soul-soldiers-shanghai-20261225",
+      "artist": "Man On Fire & The Soul Soldiers",
+      "title": "Man On Fire & The Soul Soldiers 上海 JZ Club 专场",
+      "date": "2026-12-25",
+      "time": "22:00",
+      "venue": "上海 JZ CLUB",
+      "district": "徐汇区",
+      "genre": "灵魂乐",
+      "price": "198 元",
+      "sourceUrl": "https://www.showstart.com/event/317430",
+      "updates": []
     }
   ]
 }
