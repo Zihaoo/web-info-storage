@@ -1,33 +1,204 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-02T01:02:26Z",
+  "syncedAt": "2026-12-03T01:04:23.028Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-02T01:01:51.749Z",
-      "success": "2026-12-02T01:01:51.749Z",
+      "attempt": "2026-12-03T01:03:33.390Z",
+      "success": "2026-12-03T01:03:33.390Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-02T01:01:51.749Z",
-      "success": "2026-12-02T01:01:51.749Z",
+      "attempt": "2026-12-03T01:03:33.390Z",
+      "success": "2026-12-03T01:03:33.390Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-02T01:01:51.749Z",
-      "success": "2026-12-02T01:01:51.749Z",
+      "attempt": "2026-12-03T01:03:33.390Z",
+      "success": "2026-12-03T01:03:33.390Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-02T01:01:51.749Z",
-      "success": "2026-12-02T01:01:51.749Z",
+      "attempt": "2026-12-03T01:03:33.390Z",
+      "success": "2026-12-03T01:03:33.390Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "AMNIBUS 开放预订《想吃掉我的非人少女》随机亚克力立牌、原作插画随机徽章等周边",
+      "originalTitle": "『私を喰べたい、ひとでなし』のトレーディングアクリルスタンド、トレーディング原作イラスト缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009908.000016064.html",
+      "publishedAt": "2026-12-03T00:58:41.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "想吃掉我的非人少女 立牌",
+        "想吃掉我的非人少女 徽章"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "AMNIBUS 将在韩国 Anime X Game Festival 2026 的 DAEWON MEDIA 展位销售电视动画《银魂》的人气周边",
+      "originalTitle": "「AMNIBUS」が韓国開催の「Anime X Game Festival 2026」のDAEWON MEDIAブースにて、TVアニメ『銀魂』の人気商品を販売いたします！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009899.000016064.html",
+      "publishedAt": "2026-12-02T08:00:01.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [
+        "银魂"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "银魂"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "AMNIBUS 将在韩国 Anime X Game Festival 2026 的 DAEWON MEDIA 展位销售《我推的孩子》人气周边",
+      "originalTitle": "「AMNIBUS」が韓国開催の「Anime X Game Festival 2026」のDAEWON MEDIAブースにて、『【推しの子】』の人気商品を販売いたします！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009874.000016064.html",
+      "publishedAt": "2026-12-02T08:00:01.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [
+        "我推的孩子"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我推的孩子"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "AMNIBUS 将在韩国 Anime X Game Festival 2026 的 DAEWON MEDIA 展位销售电视动画《防风少年》的人气周边",
+      "originalTitle": "「AMNIBUS」が韓国開催の「Anime X Game Festival 2026」のDAEWON MEDIAブースにて、TVアニメ『WIND BREAKER』の人気商品を販売いたします！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009870.000016064.html",
+      "publishedAt": "2026-12-02T08:00:01.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "防风少年"
+      ]
+    },
+    {
+      "thumbnail": "https://prtimes.jp/i/42572/1111/resize/d42572-1111-a43dfe46c69fffb37080-0.png",
+      "sourceId": "gsc",
+      "title": "《魔法少女ノ因習村》定于 2027 年 4 月 27 日发售，最新片头动画在 INDIE Live Expo 首次公开",
+      "originalTitle": "『魔法少女ノ因習村』発売日が2027年4月27日に決定！INDIE Live Expoで最新OP映像を初公開",
+      "url": "https://prtimes.jp/main/html/rd/p/000001111.000042572.html",
+      "publishedAt": "2026-12-02T03:00:02.000Z",
+      "region": "日本",
+      "type": "新品",
+      "ips": [],
+      "brands": [
+        "GSC"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "魔法少女ノ因習村"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "AMNIBUS 开放预订动画《章鱼哔的原罪》章鱼哔串珠刺绣布贴徽章",
+      "originalTitle": "アニメ『タコピーの原罪』のタコピー ビーズ刺繍ワッペンバッジの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009905.000016064.html",
+      "publishedAt": "2026-12-02T01:25:25.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "章鱼哔 徽章",
+        "章鱼哔"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "AMNIBUS 开放预订《MILGRAM》コトコ《ドラマ》MV 随机亚克力卡等周边",
+      "originalTitle": "『MILGRAM -ミルグラム-』のトレーディング MV アクリルカード コトコ『ドラマ』などの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009900.000016064.html",
+      "publishedAt": "2026-12-02T01:22:29.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MILGRAM 亚克力卡",
+        "MILGRAM"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "AMNIBUS 开放预订电视动画《石纪元》Botania 系列第二弹随机摇摇亚克力立牌等周边",
+      "originalTitle": "TVアニメ「Dr.STONE」のトレーディング Botania 第2弾 ゆらゆらアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009904.000016064.html",
+      "publishedAt": "2026-12-02T01:21:19.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "石纪元 立牌",
+        "石纪元"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "AMNIBUS 开放预订动画《赛马娘 芦毛灰姑娘》玉藻十字决胜服风格机车夹克",
+      "originalTitle": "アニメ『ウマ娘 シンデレラグレイ』のタマモクロス勝負服風ライダースジャケットの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009906.000016064.html",
+      "publishedAt": "2026-12-02T01:20:01.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "玉藻十字 夹克",
+        "玉藻十字"
+      ]
+    },
     {
       "thumbnail": "https://prtimes.jp/i/42572/1110/resize/d42572-1110-45b0159f23761a89c049-0.png",
       "sourceId": "gsc",
