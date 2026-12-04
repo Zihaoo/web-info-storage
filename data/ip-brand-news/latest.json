@@ -1,33 +1,183 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-03T01:04:23.028Z",
+  "syncedAt": "2026-12-04T00:58:19.839Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-03T01:03:33.390Z",
-      "success": "2026-12-03T01:03:33.390Z",
+      "attempt": "2026-12-04T00:57:34.418Z",
+      "success": "2026-12-04T00:57:34.418Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-03T01:03:33.390Z",
-      "success": "2026-12-03T01:03:33.390Z",
+      "attempt": "2026-12-04T00:57:34.418Z",
+      "success": "2026-12-04T00:57:34.418Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-03T01:03:33.390Z",
-      "success": "2026-12-03T01:03:33.390Z",
+      "attempt": "2026-12-04T00:57:34.418Z",
+      "success": "2026-12-04T00:57:34.418Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-03T01:03:33.390Z",
-      "success": "2026-12-03T01:03:33.390Z",
+      "attempt": "2026-12-04T00:57:34.418Z",
+      "success": "2026-12-04T00:57:34.418Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "gsc",
+      "title": "“Nendoroid FUNS 2026 December”首次公开全部 60 款黏土人新品，其中 7 款已开放预订",
+      "originalTitle": "「ねんどろいど」新作全60商品を初公開！「ねんどろいどFUNS 2026 December」で発表された新作の中から、予約開始7商品を一挙公開！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001099.000042572.html",
+      "publishedAt": "2026-12-03T10:47:38.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "GSC"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "黏土人"
+      ]
+    },
+    {
+      "thumbnail": "https://prtimes.jp/i/42572/1112/resize/d42572-1112-4afdcff7a3b7c19f8474-0.jpg",
+      "sourceId": "gsc",
+      "title": "黏土人表情定制服务联动「天使恶魔」黏土人，限定表情配件现已开售",
+      "originalTitle": "ねんどろいどフェイスメーカーで『ねんどろいど 天使の悪魔』コラボ開催！コラボ限定のねんどろいど表情パーツを販売中！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001112.000042572.html",
+      "publishedAt": "2026-12-03T09:00:02.000Z",
+      "region": "日本",
+      "type": "联名",
+      "ips": [],
+      "brands": [
+        "GSC"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "天使恶魔 黏土人",
+        "天使恶魔 表情配件"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "arma bianca 与 animate 的联合品牌 arti-mate 将推出《调教咖啡厅》原创服饰和杂货，由 animate 独家发售",
+      "originalTitle": "『ブレンド・S』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009875.000016064.html",
+      "publishedAt": "2026-12-03T03:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "调教咖啡厅 服饰",
+        "调教咖啡厅"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《约会大作战》（KADOMIX）快闪店将在 AMNIBUS STORE -green- 举办",
+      "originalTitle": "「『デート・ア・ライブ』（KADOMIX） POP UP SHOP in AMNIBUS STORE -green-」が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009872.000016064.html",
+      "publishedAt": "2026-12-03T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "约会大作战"
+      ]
+    },
+    {
+      "thumbnail": "https://prtimes.jp/i/37629/777/resize/d37629-777-ad1420df320b54251a16-14.png",
+      "sourceId": "sanrio",
+      "title": "大耳狗 25 周年纪念活动将于 2027 年启动，主题为“永远和你在一起，Cinnamoroll”。纪念网站、影片和主视觉图已公开",
+      "originalTitle": "シナモロール25周年アニバーサリーイヤーが2027年よりスタート！　テーマは「キミとずっと、シナモン。」 アニバーサリーサイト、ムービー、キービジュアルを公開！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000777.000037629.html",
+      "publishedAt": "2026-12-03T02:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [
+        "三丽鸥"
+      ],
+      "brands": [
+        "三丽鸥"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "大耳狗",
+        "玉桂狗"
+      ]
+    },
+    {
+      "sourceId": "bandai",
+      "title": "初音未来与 Fruit of the Loom 推出联名服饰和杂货，在原宿初音未来商店率先开售",
+      "originalTitle": "初音ミクと「Fruit of the Loom」のコラボアパレル・雑貨アイテムが登場！「初音ミクストア in 原宿」にて先行販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001083.000055569.html",
+      "publishedAt": "2026-12-03T01:30:01.000Z",
+      "region": "日本",
+      "type": "联名",
+      "ips": [],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "初音未来 服饰",
+        "初音未来"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "AMNIBUS 开放预订《守护甜心！》随机相框式亚克力挂件、随机拍立得照片等周边",
+      "originalTitle": "『しゅごキャラ！』のトレーディングフレームアクリルチャーム、トレーディングチェキプリントなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009910.000016064.html",
+      "publishedAt": "2026-12-03T01:29:49.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "守护甜心 亚克力挂件",
+        "守护甜心 拍立得"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "AMNIBUS 开放预订《关于我转生变成史莱姆这档事》第二弹随机镭射徽章、动画场景极光亚克力立牌等周边",
+      "originalTitle": "『転生したらスライムだった件』のトレーディングホログラム缶バッジvol.2、場面写オーロラアクリルスタンドなどの受注を開始！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009909.000016064.html",
+      "publishedAt": "2026-12-03T01:21:59.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "转生史莱姆 徽章",
+        "转生史莱姆 立牌"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "AMNIBUS 开放预订《想吃掉我的非人少女》随机亚克力立牌、原作插画随机徽章等周边",
