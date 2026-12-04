@@ -367,6 +367,96 @@
       "price": "198 元",
       "sourceUrl": "https://www.showstart.com/event/317430",
       "updates": []
+    },
+    {
+      "id": "nickthereal-shanghai-20261205",
+      "artist": "周汤豪 NICKTHEREAL",
+      "title": "REALIVE 上海限定版",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "venue": "回响之地·前滩馆",
+      "district": "浦东新区",
+      "genre": "流行 / Hip-Hop",
+      "price": "普通票 380、520 元，VIP 票 680 元",
+      "sourceUrl": "https://www.showstart.com/event/314384",
+      "updates": [
+        {
+          "at": "2026-10-29T13:14:00+08:00",
+          "type": "演出官宣",
+          "sourceUrl": "https://www.sina.cn/news/detail/5359344889102682.html"
+        }
+      ]
+    },
+    {
+      "id": "ak-liuzhang-shanghai-20261219",
+      "artist": "AK刘彰",
+      "title": "Ace to King 生日音乐会",
+      "date": "2026-12-19",
+      "time": "19:30",
+      "venue": "回响之地·前滩馆",
+      "district": "浦东新区",
+      "genre": "Hip-Hop",
+      "price": "B 区早鸟票 298 元，B 区票 398 元，A 区票 498 元，VIP 票 698 元",
+      "sourceUrl": "https://www.showstart.com/event/316375",
+      "updates": []
+    },
+    {
+      "id": "mac-ova-seas-shanghai-20261225",
+      "artist": "MAC OVA SEAS",
+      "title": "MOSLOS 呈现｜MAC OVA SEAS《冬》上海专场",
+      "date": "2026-12-25",
+      "time": "20:00",
+      "venue": "上海 PHASE蜚声LIVEHOUSE",
+      "district": "静安区",
+      "genre": "Hip-Hop",
+      "price": "普通票 298 元，VIP 票 398 元",
+      "sourceUrl": "https://www.showstart.com/event/317089",
+      "updates": []
+    },
+    {
+      "id": "xmaswu-shanghai-20270102",
+      "artist": "XMASwu 吴骜",
+      "title": "Chapter.2: WU 上海站",
+      "date": "2027-01-02",
+      "time": "20:00",
+      "venue": "瓦肆 VAS evo（虹口店）",
+      "district": "虹口区",
+      "genre": "Hip-Hop / 流行",
+      "price": "预售票 188 元，全价票 238 元，VIP 票 328 元",
+      "sourceUrl": "https://www.showstart.com/event/315980",
+      "updates": []
+    },
+    {
+      "id": "cashtrippy-shanghai-20270109",
+      "artist": "CashTrippy、kkluv、LSGCsikoriot四口",
+      "title": "RACER MINI TOUR 上海站",
+      "date": "2027-01-09",
+      "time": "20:00",
+      "venue": "上海 PHASE蜚声LIVEHOUSE",
+      "district": "静安区",
+      "genre": "Hip-Hop",
+      "price": "全价票 288 元，VIP 票 388 元",
+      "sourceUrl": "https://www.showstart.com/event/313379",
+      "updates": []
+    },
+    {
+      "id": "light-up-shanghai-20270116",
+      "artist": "弹壳 Danko、Rapeter、奔 BENZO、翁杰 Winjay",
+      "title": "LIGHT UP 2027 重燃巅峰演唱会上海站",
+      "date": "2027-01-16",
+      "time": "19:00",
+      "venue": "国家会展中心（上海）虹馆 EH",
+      "district": "青浦区",
+      "genre": "Hip-Hop",
+      "price": "看台 380、480、680 元，内场 780、880 元",
+      "sourceUrl": "https://www.sina.cn/news/detail/5371697215047500.html",
+      "updates": [
+        {
+          "at": "2026-12-02T15:18:00+08:00",
+          "type": "官宣阵容及票价，预售时间待公布",
+          "sourceUrl": "https://www.sina.cn/news/detail/5371697215047500.html"
+        }
+      ]
     }
   ]
 }
