@@ -1,33 +1,110 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-04T00:58:19.839Z",
+  "syncedAt": "2026-12-05T01:01:19.634Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-04T00:57:34.418Z",
-      "success": "2026-12-04T00:57:34.418Z",
+      "attempt": "2026-12-05T01:00:19.833Z",
+      "success": "2026-12-05T01:00:19.833Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-04T00:57:34.418Z",
-      "success": "2026-12-04T00:57:34.418Z",
+      "attempt": "2026-12-05T01:00:19.833Z",
+      "success": "2026-12-05T01:00:19.833Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-04T00:57:34.418Z",
-      "success": "2026-12-04T00:57:34.418Z",
+      "attempt": "2026-12-05T01:00:19.833Z",
+      "success": "2026-12-05T01:00:19.833Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-04T00:57:34.418Z",
-      "success": "2026-12-04T00:57:34.418Z",
+      "attempt": "2026-12-05T01:00:19.833Z",
+      "success": "2026-12-05T01:00:19.833Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "bandai",
+      "title": "为纪念“偶像大师 SideM M祭 2026 in Winter Wonderland”举办，以活动原创服装为灵感的高光彩妆系列登场",
+      "originalTitle": "「THE IDOLM@STER SideM Mフェス 2026 in Winter Wonderland」開催記念！オリジナル衣装をイメージした「ハイライターコレクション」が登場",
+      "url": "https://prtimes.jp/main/html/rd/p/000001091.000055569.html",
+      "publishedAt": "2026-12-04T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "偶像大师SideM 高光",
+        "偶像大师SideM"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "纪念《战姬绝唱》系列15周年，《战姬绝唱SYMPHOGEAR XV》主题快闪店「-white-」确定将在 AMNIBUS STORE 举办",
+      "originalTitle": "「シンフォギアシリーズ」15周年記念！「『戦姫絶唱シンフォギアＸＶ』 POP UP SHOP in AMNIBUS STORE -white-」が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009885.000016064.html",
+      "publishedAt": "2026-12-04T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "战姬绝唱XV",
+        "战姬绝唱"
+      ]
+    },
+    {
+      "sourceId": "bandai",
+      "title": "STRICT-G Embroidery 系列推出《机动战士高达SEED》全刺绣图案T恤",
+      "originalTitle": "STRICT-G Embroideryシリーズより『機動戦士ガンダムSEED』の新作のフル刺繍Tシャツが登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001086.000055569.html",
+      "publishedAt": "2026-12-04T02:30:01.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [
+        "高达系列"
+      ],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达SEED 刺绣T恤",
+        "高达SEED"
+      ]
+    },
+    {
+      "sourceId": "bandai",
+      "title": "《机动战士高达》携手来自福冈的军品店 WAIPER，推出正统军装风格服饰",
+      "originalTitle": "『機動戦士ガンダム』より、福岡発のミリタリーショップ、WAIPER（ワイパー）とのコラボによる、本格ミリタリーウェアが登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001079.000055569.html",
+      "publishedAt": "2026-12-04T01:30:01.000Z",
+      "region": "日本",
+      "type": "联名",
+      "ips": [
+        "高达系列"
+      ],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "机动战士高达 军装",
+        "机动战士高达"
+      ]
+    },
     {
       "sourceId": "gsc",
       "title": "“Nendoroid FUNS 2026 December”首次公开全部 60 款黏土人新品，其中 7 款已开放预订",
