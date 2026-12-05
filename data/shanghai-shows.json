@@ -457,6 +457,35 @@
           "sourceUrl": "https://www.sina.cn/news/detail/5371697215047500.html"
         }
       ]
+    },
+    {
+      "id": "beabadoobee-shanghai-20270407",
+      "artist": "beabadoobee",
+      "title": "The Powerlines Tour 上海站",
+      "date": "2027-04-07",
+      "time": "20:00",
+      "venue": "回响之地·长宁馆",
+      "district": "长宁区",
+      "genre": "欧美流行 / 另类流行",
+      "price": "前区 520 元，中区 420 元，后区 320 元",
+      "sourceUrl": "https://www.livenation.cn/event/beabadoobee-the-powerlines-tour-shanghai-tickets-edp1719268",
+      "updates": [
+        {
+          "type": "上海站官宣",
+          "at": "2026-12-03T12:00:00+08:00",
+          "sourceUrl": "https://www.sina.cn/news/detail/5372009865285759.html"
+        },
+        {
+          "type": "携程旅行独家预售",
+          "at": "2026-12-07T12:00:00+08:00",
+          "sourceUrl": "https://m.weibo.cn/2/detail/5372138120546424"
+        },
+        {
+          "type": "正式开售",
+          "at": "2026-12-08T12:00:00+08:00",
+          "sourceUrl": "https://www.livenation.cn/event/beabadoobee-the-powerlines-tour-shanghai-tickets-edp1719268"
+        }
+      ]
     }
   ]
 }
