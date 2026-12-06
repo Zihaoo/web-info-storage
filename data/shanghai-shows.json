@@ -486,6 +486,25 @@
           "sourceUrl": "https://www.livenation.cn/event/beabadoobee-the-powerlines-tour-shanghai-tickets-edp1719268"
         }
       ]
+    },
+    {
+      "id": "puzzle-land-shanghai-20270101",
+      "artist": "C-BLOCK、王齐铭、Top Barry、加木",
+      "title": "PUZZLE LAND 上海站",
+      "date": "2027-01-01",
+      "time": "19:00",
+      "venue": "梅赛德斯-奔驰文化中心",
+      "district": "浦东新区",
+      "genre": "Hip-Hop",
+      "price": "380–980 元",
+      "sourceUrl": "https://www.sina.cn/news/detail/5372392140441394.html",
+      "updates": [
+        {
+          "type": "上海站官宣，票星球开放预约",
+          "at": "2026-12-04T13:19:00+08:00",
+          "sourceUrl": "https://www.sina.cn/news/detail/5372392140441394.html"
+        }
+      ]
     }
   ]
 }
