@@ -511,6 +511,45 @@
           "sourceUrl": "https://www.sina.cn/news/detail/5373102787922381.html"
         }
       ]
+    },
+    {
+      "id": "yufeng-shanghai-20261212",
+      "artist": "余枫、李琦",
+      "title": "十二回响 · 余枫个人演唱会",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "venue": "LIVERSE音宇宙（上海）",
+      "district": "徐汇区",
+      "genre": "R&B / 电子流行",
+      "price": "普票、二层普票 180 元，VIP、二层 VIP 280 元，SVIP 380 元",
+      "sourceUrl": "https://www.showstart.com/event/312762",
+      "updates": []
+    },
+    {
+      "id": "landy-wen-shanghai-20261212",
+      "artist": "温岚",
+      "title": "岚·趴踢 Livehouse 巡回上海站",
+      "date": "2026-12-12",
+      "time": "19:30",
+      "venue": "回响之地·长宁馆",
+      "district": "长宁区",
+      "genre": "R&B / 流行",
+      "price": "早鸟票 299 元，全价票 399 元",
+      "sourceUrl": "https://www.showstart.com/event/293877",
+      "updates": []
+    },
+    {
+      "id": "man-on-fire-soul-soldiers-shanghai-20261212",
+      "artist": "Man On Fire & The Soul Soldiers",
+      "title": "Man On Fire & The Soul Soldiers 上海 JZ Club 专场",
+      "date": "2026-12-12",
+      "time": "22:00",
+      "venue": "上海 JZ CLUB",
+      "district": "徐汇区",
+      "genre": "灵魂乐",
+      "price": "S 区单人票 198 元",
+      "sourceUrl": "https://www.showstart.com/event/317795",
+      "updates": []
     }
   ]
 }
