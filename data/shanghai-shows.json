@@ -550,6 +550,54 @@
       "price": "S 区单人票 198 元",
       "sourceUrl": "https://www.showstart.com/event/317795",
       "updates": []
+    },
+    {
+      "id": "jeff-bernat-shanghai-20270225",
+      "artist": "Jeff Bernat",
+      "title": "Luv Language 上海站",
+      "date": "2027-02-25",
+      "time": "20:00",
+      "venue": "MODERN SKY LAB上海",
+      "district": "虹口区",
+      "genre": "R&B",
+      "price": "全价票 320 元，优先入场票 420 元",
+      "sourceUrl": "https://www.showstart.com/event/317668",
+      "updates": [
+        {
+          "type": "上海站官宣",
+          "at": "2026-12-08T18:01:00+08:00",
+          "sourceUrl": "https://www.sina.cn/news/detail/5373912749971762.html"
+        },
+        {
+          "type": "正式开售",
+          "at": "2026-12-11T18:00:00+08:00",
+          "sourceUrl": "https://www.sina.cn/news/detail/5373912749971762.html"
+        }
+      ]
+    },
+    {
+      "id": "chen-yihao-shanghai-20261218",
+      "artist": "陈一豪Clear、Matt吕彦良、周乘羽",
+      "title": "也不高尚 巡演上海站",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "MODERN SKY LAB上海",
+      "district": "虹口区",
+      "genre": "Hip-Hop / R&B",
+      "price": "早鸟票 168 元，全价票 208 元，VIP 票 258 元",
+      "sourceUrl": "https://www.showstart.com/event/316170",
+      "updates": [
+        {
+          "type": "上海站官宣",
+          "at": "2026-11-20T18:00:00+08:00",
+          "sourceUrl": "https://www.sina.cn/news/detail/5367389375431336.html"
+        },
+        {
+          "type": "正式开售",
+          "at": "2026-11-24T20:00:00+08:00",
+          "sourceUrl": "https://www.sina.cn/news/detail/5367389375431336.html"
+        }
+      ]
     }
   ]
 }
