@@ -1,33 +1,70 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-09T01:04:15.346Z",
+  "syncedAt": "2026-12-10T01:05:05.375Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-09T01:03:57.894Z",
-      "success": "2026-12-09T01:03:57.894Z",
+      "attempt": "2026-12-10T01:04:44.155Z",
+      "success": "2026-12-10T01:04:44.155Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-09T01:03:57.894Z",
-      "success": "2026-12-09T01:03:57.894Z",
+      "attempt": "2026-12-10T01:04:44.155Z",
+      "success": "2026-12-10T01:04:44.155Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-09T01:03:57.894Z",
-      "success": "2026-12-09T01:03:57.894Z",
+      "attempt": "2026-12-10T01:04:44.155Z",
+      "success": "2026-12-10T01:04:44.155Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-09T01:03:57.894Z",
-      "success": "2026-12-09T01:03:57.894Z",
+      "attempt": "2026-12-10T01:04:44.155Z",
+      "success": "2026-12-10T01:04:44.155Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "《游戏人生》全新绘制的舞姬造型主题线上抽奖开售",
+      "originalTitle": "『ノーゲーム・ノーライフ』 描き下ろし 踊り子ver. オンラインくじが販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009933.000016064.html",
+      "publishedAt": "2026-12-09T01:25:59.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "游戏人生"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "TV 动画《炎の闘球女 ドッジ弾子》的随机徽章、随机动画场景明信片等商品在 AMNIBUS 开放预订",
+      "originalTitle": "TVアニメ「炎の闘球女　ドッジ弾子」のトレーディング缶バッジ、トレーディング場面写ポストカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009932.000016064.html",
+      "publishedAt": "2026-12-09T01:11:26.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ドッジ弾子 徽章",
+        "ドッジ弾子 明信片"
+      ]
+    },
     {
       "sourceId": "bandai",
       "title": "絡繰魂推出动画《鬼灭之刃》系列商品",
