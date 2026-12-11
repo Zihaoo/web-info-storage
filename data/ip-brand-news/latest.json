@@ -1,33 +1,146 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-10T01:05:05.375Z",
+  "syncedAt": "2026-12-11T00:59:41.610Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-10T01:04:44.155Z",
-      "success": "2026-12-10T01:04:44.155Z",
+      "attempt": "2026-12-11T00:59:07.568Z",
+      "success": "2026-12-11T00:59:07.568Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-10T01:04:44.155Z",
-      "success": "2026-12-10T01:04:44.155Z",
+      "attempt": "2026-12-11T00:59:07.568Z",
+      "success": "2026-12-11T00:59:07.568Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-10T01:04:44.155Z",
-      "success": "2026-12-10T01:04:44.155Z",
+      "attempt": "2026-12-11T00:59:07.568Z",
+      "success": "2026-12-11T00:59:07.568Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-10T01:04:44.155Z",
-      "success": "2026-12-10T01:04:44.155Z",
+      "attempt": "2026-12-11T00:59:07.568Z",
+      "success": "2026-12-11T00:59:07.568Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "bandai",
+      "title": "《刀剑乱舞ONLINE》人气唇油「しずくヴェールリップオイル」推出期待已久的第二弹，以刀剑男士为设计灵感",
+      "originalTitle": "「刀剣乱舞ONLINE」より刀剣男士をイメージした人気リップオイル、待望の『しずくヴェールリップオイル 第二弾』が登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001093.000055569.html",
+      "publishedAt": "2026-12-10T06:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "刀剑乱舞 唇油",
+        "刀剑乱舞"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《擅长捉弄的高木同学》第二弹快闪店确定将在 TOWER RECORDS 举办",
+      "originalTitle": "『からかい上手の高木さん』 POP UP SHOP in TOWER RECORDS vol.2が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009930.000016064.html",
+      "publishedAt": "2026-12-10T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "擅长捉弄的高木同学",
+        "高木同学"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《进击的巨人》第五弹快闪店确定将在丸井举办",
+      "originalTitle": "「TVアニメ『進撃の巨人』 POP UP SHOP in マルイ vol.5」の開催が決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009907.000016064.html",
+      "publishedAt": "2026-12-10T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [
+        "进击的巨人"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "进击的巨人"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "AMNIBUS 确认参展 Jump Festa 2027，将抢先发售多款采用电视动画《家庭教师HITMAN REBORN!》全新绘制插画的商品",
+      "originalTitle": "「AMNIBUS」が「ジャンプフェスタ2027」に出展決定！TVアニメ『家庭教師ヒットマンREBORN!』の新規描き下ろし商品を多数先行販売いたします！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009833.000016064.html",
+      "publishedAt": "2026-12-10T03:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "家庭教师REBORN"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《新剧场版☆Keroro军曹 复活后地球立刻面临毁灭危机是也！》POPOON 系列随机款亚克力立牌等商品预订",
+      "originalTitle": "『新劇場版☆ケロロ軍曹 復活して速攻地球滅亡の危機であります！』のトレーディング POPOON アクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009935.000016064.html",
+      "publishedAt": "2026-12-10T01:18:57.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Keroro军曹 立牌",
+        "青蛙军曹"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《TRIGUN STARGAZE》瓦修·史坦比特半月形多功能单肩包等商品预订",
+      "originalTitle": "TVアニメ「TRIGUN STARGAZE」のヴァッシュ・ザ・スタンピード 半月型多機能ショルダーバッグなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009936.000016064.html",
+      "publishedAt": "2026-12-10T01:18:38.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "瓦修 单肩包",
+        "枪神 单肩包"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "《游戏人生》全新绘制的舞姬造型主题线上抽奖开售",
