@@ -1,33 +1,91 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-11T00:59:41.610Z",
+  "syncedAt": "2026-12-12T01:05:03.747Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-11T00:59:07.568Z",
-      "success": "2026-12-11T00:59:07.568Z",
+      "attempt": "2026-12-12T01:04:25.790Z",
+      "success": "2026-12-12T01:04:25.790Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-11T00:59:07.568Z",
-      "success": "2026-12-11T00:59:07.568Z",
+      "attempt": "2026-12-12T01:04:25.790Z",
+      "success": "2026-12-12T01:04:25.790Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-11T00:59:07.568Z",
-      "success": "2026-12-11T00:59:07.568Z",
+      "attempt": "2026-12-12T01:04:25.790Z",
+      "success": "2026-12-12T01:04:25.790Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-11T00:59:07.568Z",
-      "success": "2026-12-11T00:59:07.568Z",
+      "attempt": "2026-12-12T01:04:25.790Z",
+      "success": "2026-12-12T01:04:25.790Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "《军火女王》与英式酒吧 HUB 公布联动详情",
+      "originalTitle": "【ヨルムンガンド × 英国風PUB「HUB」】の詳細公開！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009931.000016064.html",
+      "publishedAt": "2026-12-11T03:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "军火女王"
+      ]
+    },
+    {
+      "sourceId": "bandai",
+      "title": "《机动战士高达》推出感温马克杯，由美浓烧老窑厂「丸モ高木陶器」制作，倒入热水便会显现鲜艳色彩",
+      "originalTitle": "『機動戦士ガンダム』から、美濃焼の老舗窯元「丸モ高木陶器」謹製、お湯を注ぐと鮮やかな色彩が浮かび上がる、温感マグが登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001092.000055569.html",
+      "publishedAt": "2026-12-11T01:30:01.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [
+        "高达系列"
+      ],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 变色马克杯",
+        "高达 马克杯"
+      ]
+    },
+    {
+      "sourceId": "bandai",
+      "title": "《机动战士高达》首次与 MIYOSHI RUG 联名",
+      "originalTitle": "『機動戦士ガンダム』と「MIYOSHI RUG」の初コラボレーション！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001084.000055569.html",
+      "publishedAt": "2026-12-11T01:00:02.000Z",
+      "region": "日本",
+      "type": "联名",
+      "ips": [
+        "高达系列"
+      ],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "机动战士高达",
+        "高达"
+      ]
+    },
     {
       "sourceId": "bandai",
       "title": "《刀剑乱舞ONLINE》人气唇油「しずくヴェールリップオイル」推出期待已久的第二弹，以刀剑男士为设计灵感",
