@@ -598,6 +598,43 @@
           "sourceUrl": "https://www.sina.cn/news/detail/5367389375431336.html"
         }
       ]
+    },
+    {
+      "id": "hsien-ching-shanghai-20261217",
+      "artist": "陈嫺静 Hsien Ching",
+      "title": "下次再見 See you Next time 東地球巡迴 上海站",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "venue": "瓦肆 VAS est（徐汇店）",
+      "district": "徐汇区",
+      "genre": "Hip-Hop",
+      "price": "预售票 280 元，全价票 320 元",
+      "sourceUrl": "https://www.showstart.com/event/317296",
+      "updates": []
+    },
+    {
+      "id": "tori-kelly-shanghai-20270612",
+      "artist": "Tori Kelly",
+      "title": "Tori Kelly 上海站",
+      "date": "2027-06-12",
+      "time": "",
+      "venue": "GT·CH8 LIVE（上海店）",
+      "district": "普陀区",
+      "genre": "R&B / 欧美流行",
+      "price": "待确认",
+      "sourceUrl": "https://www.livenation.cn/event/tori-kelly-shanghai-shanghai-tickets-edp1731780",
+      "updates": [
+        {
+          "type": "上海站官宣",
+          "at": "2026-12-11T17:00:00+08:00",
+          "sourceUrl": "https://www.sina.cn/media/5578674228"
+        },
+        {
+          "type": "正式开售",
+          "at": "2026-12-16T15:00:00+08:00",
+          "sourceUrl": "https://www.livenation.cn/event/tori-kelly-shanghai-shanghai-tickets-edp1731780"
+        }
+      ]
     }
   ]
 }
