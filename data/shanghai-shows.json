@@ -187,7 +187,7 @@
     {
       "id": "trickyzb-shanghai-20261204",
       "artist": "TrickYZB、ICE 杨长青、BLOW FEVER、Lil MILK",
-      "title": "《CN SWAG》巡演上海站",
+      "title": "《CN SWAG》巡演上海站（已延期，新日期待定）",
       "date": "2026-12-04",
       "time": "20:00",
       "venue": "星在文化中心 2F未来剧场",
@@ -195,7 +195,12 @@
       "genre": "Hip-Hop",
       "price": "早鸟票 158 元，预售票 188 元，全价票 198 元，VIP 票 248 元，双人票 388 元",
       "sourceUrl": "https://www.showstart.com/event/316037",
-      "updates": []
+      "updates": [
+        {
+          "type": "原定12月4日场次延期，新开演时间待定",
+          "sourceUrl": "https://www.showstart.com/event/316037"
+        }
+      ]
     },
     {
       "id": "zhangfangzhao-shanghai-20261204",
@@ -621,13 +626,13 @@
       "venue": "GT·CH8 LIVE（上海店）",
       "district": "普陀区",
       "genre": "R&B / 欧美流行",
-      "price": "待确认",
+      "price": "全价票 320 元，优先入场票 480 元",
       "sourceUrl": "https://www.livenation.cn/event/tori-kelly-shanghai-shanghai-tickets-edp1731780",
       "updates": [
         {
           "type": "上海站官宣",
           "at": "2026-12-11T17:00:00+08:00",
-          "sourceUrl": "https://www.sina.cn/media/5578674228"
+          "sourceUrl": "https://www.sina.cn/news/detail/5374984413515496.html"
         },
         {
           "type": "正式开售",
