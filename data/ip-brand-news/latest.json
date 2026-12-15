@@ -1,33 +1,204 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-14T01:06:12.644Z",
+  "syncedAt": "2026-12-15T01:03:41.446Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-14T01:05:43.944Z",
-      "success": "2026-12-14T01:05:43.944Z",
+      "attempt": "2026-12-15T01:03:10.173Z",
+      "success": "2026-12-15T01:03:10.173Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-14T01:05:43.944Z",
-      "success": "2026-12-14T01:05:43.944Z",
+      "attempt": "2026-12-15T01:03:10.173Z",
+      "success": "2026-12-15T01:03:10.173Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-14T01:05:43.944Z",
-      "success": "2026-12-14T01:05:43.944Z",
+      "attempt": "2026-12-15T01:03:10.173Z",
+      "success": "2026-12-15T01:03:10.173Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-14T01:05:43.944Z",
-      "success": "2026-12-14T01:05:43.944Z",
+      "attempt": "2026-12-15T01:03:10.173Z",
+      "success": "2026-12-15T01:03:10.173Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《游戏人生》「空白」剧照随机款金属光泽徽章等商品预订",
+      "originalTitle": "『ノーゲーム・ノーライフ』のトレーディング 『　　』 場面写メタリック缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009947.000016064.html",
+      "publishedAt": "2026-12-15T01:00:51.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "游戏人生 徽章",
+        "游戏人生"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《beatmania IIDX》与《jubeat》联合快闪店确定在 VOLKS 秋叶原 Hobby 天国 2 举办",
+      "originalTitle": "「beatmania IIDX ＆ jubeat POP UP SHOP in ボークス秋葉原ホビー天国2」が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009928.000016064.html",
+      "publishedAt": "2026-12-14T08:00:01.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "beatmania IIDX",
+        "jubeat"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《全职猎人》蹲姿主题全新插画随机款亚克力立牌等商品预订",
+      "originalTitle": "TVアニメ『HUNTER×HUNTER』の描き下ろし crouch ver. トレーディングアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009941.000016064.html",
+      "publishedAt": "2026-12-14T02:11:26.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "全职猎人 立牌",
+        "全职猎人"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《GIVEN 被赠与的未来 剧场版：去海边》Aure Glass 系列随机款亚克力杯垫等商品预订",
+      "originalTitle": "『映画 ギヴン 海へ』のトレーディング Aure Glass アクリルコースターなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009942.000016064.html",
+      "publishedAt": "2026-12-14T02:09:15.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "被赠与的未来 杯垫",
+        "GIVEN 杯垫"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《末日时在做什么？有没有空？可以来拯救吗？》珂朵莉台词款尼龙夹克等商品预订",
+      "originalTitle": "TVアニメ『終末なにしてますか？忙しいですか？救ってもらっていいですか？』のクトリ 台詞ナイロンジャケットなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009943.000016064.html",
+      "publishedAt": "2026-12-14T02:05:57.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "珂朵莉 夹克",
+        "珂朵莉"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《雪球地球》随机款亚克力立牌、极光效果徽章等商品预订",
+      "originalTitle": "TVアニメ「スノウボールアース」のトレーディングアクリルスタンド、トレーディングオーロラ缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009945.000016064.html",
+      "publishedAt": "2026-12-14T01:59:20.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "雪球地球 立牌",
+        "雪球地球 徽章"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放动画《入间同学入魔了！》「和毛绒玩偶在一起」主题全新插画随机款亚克力卡等商品预订",
+      "originalTitle": "アニメ「魔入りました！入間くん」の描き下ろし ぬいぐるみと一緒ver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009939.000016064.html",
+      "publishedAt": "2026-12-14T01:57:45.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "入间同学入魔了 亚克力卡",
+        "入间同学"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放动画《入间同学入魔了！》购物主题全新插画随机款亚克力立牌等商品预订",
+      "originalTitle": "アニメ「魔入りました！入間くん」の描き下ろし ショッピングver. トレーディングアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009938.000016064.html",
+      "publishedAt": "2026-12-14T01:40:58.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "入间同学入魔了 立牌",
+        "入间同学"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《黑色四叶草》「战斗的背影」主题全新插画随机款亚克力立牌等商品预订",
+      "originalTitle": "TVアニメ『ブラッククローバー』の描き下ろし 戦う背中ver. トレーディングアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009946.000016064.html",
+      "publishedAt": "2026-12-14T01:40:56.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "黑色四叶草 立牌",
+        "黑色四叶草"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "《军火女王》与英式酒吧 HUB 公布联动详情",
