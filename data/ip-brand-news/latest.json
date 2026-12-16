@@ -1,33 +1,53 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-16T00:59:15.534Z",
+  "syncedAt": "2026-12-16T01:02:54.091Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-16T00:58:50.133Z",
-      "success": "2026-12-16T00:58:50.133Z",
+      "attempt": "2026-12-16T01:02:31.699Z",
+      "success": "2026-12-16T01:02:31.699Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-16T00:58:50.133Z",
-      "success": "2026-12-16T00:58:50.133Z",
+      "attempt": "2026-12-16T01:02:31.699Z",
+      "success": "2026-12-16T01:02:31.699Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-16T00:58:50.133Z",
-      "success": "2026-12-16T00:58:50.133Z",
+      "attempt": "2026-12-16T01:02:31.699Z",
+      "success": "2026-12-16T01:02:31.699Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-16T00:58:50.133Z",
-      "success": "2026-12-16T00:58:50.133Z",
+      "attempt": "2026-12-16T01:02:31.699Z",
+      "success": "2026-12-16T01:02:31.699Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "thumbnail": "https://prtimes.jp/i/37629/781/resize/d37629-781-de9000dbe6016b46d0fc-0.jpg",
+      "sourceId": "sanrio",
+      "title": "「草莓之家」将在山梨重新亮相，预计自 2027 年春季起在「山梨草莓国王博物馆」向公众开放",
+      "originalTitle": "「いちごのお家」が山梨で新たなスタート　「山梨いちごの王さまミュージアム」で2027年春より公開予定",
+      "url": "https://prtimes.jp/main/html/rd/p/000000781.000037629.html",
+      "publishedAt": "2026-12-16T01:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [
+        "三丽鸥"
+      ],
+      "brands": [
+        "三丽鸥"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "草莓国王"
+      ]
+    },
     {
       "thumbnail": "https://prtimes.jp/i/37629/778/resize/d37629-778-a45eda75ee109286d080-3.jpg",
       "sourceId": "sanrio",
