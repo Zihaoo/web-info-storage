@@ -1,33 +1,147 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-15T01:03:41.446Z",
+  "syncedAt": "2026-12-16T00:59:15.534Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-15T01:03:10.173Z",
-      "success": "2026-12-15T01:03:10.173Z",
+      "attempt": "2026-12-16T00:58:50.133Z",
+      "success": "2026-12-16T00:58:50.133Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-15T01:03:10.173Z",
-      "success": "2026-12-15T01:03:10.173Z",
+      "attempt": "2026-12-16T00:58:50.133Z",
+      "success": "2026-12-16T00:58:50.133Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-15T01:03:10.173Z",
-      "success": "2026-12-15T01:03:10.173Z",
+      "attempt": "2026-12-16T00:58:50.133Z",
+      "success": "2026-12-16T00:58:50.133Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-15T01:03:10.173Z",
-      "success": "2026-12-15T01:03:10.173Z",
+      "attempt": "2026-12-16T00:58:50.133Z",
+      "success": "2026-12-16T00:58:50.133Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "thumbnail": "https://prtimes.jp/i/37629/778/resize/d37629-778-a45eda75ee109286d080-3.jpg",
+      "sourceId": "sanrio",
+      "title": "美乐蒂主题展「忠于自己的喜好 WITH MY MELODY」将于 1 月 14 日（周四）起在银座限时举办",
+      "originalTitle": "「好きにすなおに生きている展 WITH MY MELODY」1月14日(木)より銀座で期間限定開催",
+      "url": "https://prtimes.jp/main/html/rd/p/000000778.000037629.html",
+      "publishedAt": "2026-12-15T02:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [
+        "三丽鸥"
+      ],
+      "brands": [
+        "三丽鸥"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "美乐蒂"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《#ゾンビさがしてます》随机款闪粉徽章等商品预订，采用カツヲ老师全新绘制的泳装插画",
+      "originalTitle": "TVアニメ『#ゾンビさがしてます』のカツヲ先生 描き下ろし 水着ver. トレーディンググリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009949.000016064.html",
+      "publishedAt": "2026-12-15T01:18:11.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "#ゾンビさがしてます 徽章",
+        "#ゾンビさがしてます"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《GANGSTA.》随机款闪粉徽章等商品预订，采用コースケ老师全新绘制的「过去与现在」主题插画",
+      "originalTitle": "『GANGSTA.』のコースケ先生 描き下ろし 過去と現在ver. トレーディンググリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009951.000016064.html",
+      "publishedAt": "2026-12-15T01:15:33.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "黑街 徽章",
+        "GANGSTA."
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《魔法少女奈叶 EXCEEDS Gun Blaze Vengeance》随机款剧照徽章等商品预订",
+      "originalTitle": "『魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance』のトレーディング場面写缶バッジなどの受注を開始！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009952.000016064.html",
+      "publishedAt": "2026-12-15T01:12:00.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "魔法少女奈叶 徽章",
+        "魔法少女奈叶"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《组长女儿与照料专员》线上抽奖开售",
+      "originalTitle": "『組長娘と世話係』 オンラインくじが販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009953.000016064.html",
+      "publishedAt": "2026-12-15T01:05:47.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "组长女儿与照料专员"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《游戏人生 零》随机款剧照闪粉徽章等商品预订",
+      "originalTitle": "『ノーゲーム・ノーライフ ゼロ』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009948.000016064.html",
+      "publishedAt": "2026-12-15T01:04:47.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "游戏人生零 徽章",
+        "游戏人生"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "动漫原创周边商城 AMNIBUS 开放《游戏人生》「空白」剧照随机款金属光泽徽章等商品预订",
