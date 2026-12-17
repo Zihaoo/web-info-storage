@@ -1,33 +1,147 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-16T01:02:54.091Z",
+  "syncedAt": "2026-12-17T01:00:05.450Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-16T01:02:31.699Z",
-      "success": "2026-12-16T01:02:31.699Z",
+      "attempt": "2026-12-17T00:59:38.162Z",
+      "success": "2026-12-17T00:59:38.162Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-16T01:02:31.699Z",
-      "success": "2026-12-16T01:02:31.699Z",
+      "attempt": "2026-12-17T00:59:38.162Z",
+      "success": "2026-12-17T00:59:38.162Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-16T01:02:31.699Z",
-      "success": "2026-12-16T01:02:31.699Z",
+      "attempt": "2026-12-17T00:59:38.162Z",
+      "success": "2026-12-17T00:59:38.162Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-16T01:02:31.699Z",
-      "success": "2026-12-16T01:02:31.699Z",
+      "attempt": "2026-12-17T00:59:38.162Z",
+      "success": "2026-12-17T00:59:38.162Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《超巡！超条前辈》随机款闪粉徽章、插画卡等商品预订",
+      "originalTitle": "TVアニメ『超巡！超条先輩』のトレーディンググリッター缶バッジ、トレーディングイラストカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009957.000016064.html",
+      "publishedAt": "2026-12-16T02:36:14.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "超巡超条前辈 徽章",
+        "超巡超条前辈 插画卡"
+      ]
+    },
+    {
+      "sourceId": "bandai",
+      "title": "全新 Q 版角色品牌「くるんぽっぷ」亮相，以转身回望、俏皮指向前方的姿势为特色。首弹推出电视动画《咒术回战》亚克力立牌和徽章",
+      "originalTitle": "くるんと振り向き＆ポップな指さしポーズが特徴の新ミニキャラブランド「くるんぽっぷ」始動！第1弾はTVアニメ『呪術廻戦』よりアクスタと缶バッジが登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001089.000055569.html",
+      "publishedAt": "2026-12-16T02:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [
+        "咒术回战"
+      ],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "咒术回战 立牌",
+        "咒术回战 徽章"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《ネガティヴハッピィ》ユウヒ 2026 年生日套装预订，采用全新拍摄的照片",
+      "originalTitle": "『ネガティヴハッピィ』の撮り下ろし ユウヒ バースデーセット2026の受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009956.000016064.html",
+      "publishedAt": "2026-12-16T01:50:42.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ユウヒ 生日套装",
+        "ネガティヴハッピィ"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《薰香花朵凛然绽放》随机款剧照徽章等商品预订，徽章图案仅选用紬凛太郎与和栗薰子",
+      "originalTitle": "TVアニメ「薫る花は凛と咲く」のトレーディング 紬 凛太郎&和栗薫子オンリー 場面写 缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009958.000016064.html",
+      "publishedAt": "2026-12-16T01:45:04.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "薰香花朵凛然绽放 徽章",
+        "和栗薰子 徽章"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《关于我转生变成史莱姆这档事》随机款带配件的相框式亚克力挂件、大号亚克力立牌等商品预订",
+      "originalTitle": "『転生したらスライムだった件』のトレーディングパーツ付きフレームアクリルチャーム、BIGアクリルスタンドなどの受注を開始！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009959.000016064.html",
+      "publishedAt": "2026-12-16T01:24:02.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "转生史莱姆 亚克力挂件",
+        "转生史莱姆 立牌"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《人造人009 ネメシス》线上抽奖开售",
+      "originalTitle": "『サイボーグ009 ネメシス』オンラインくじが販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009960.000016064.html",
+      "publishedAt": "2026-12-16T01:12:11.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "人造人009"
+      ]
+    },
     {
       "thumbnail": "https://prtimes.jp/i/37629/781/resize/d37629-781-de9000dbe6016b46d0fc-0.jpg",
       "sourceId": "sanrio",
