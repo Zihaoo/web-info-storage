@@ -640,6 +640,30 @@
           "sourceUrl": "https://www.livenation.cn/event/tori-kelly-shanghai-shanghai-tickets-edp1731780"
         }
       ]
+    },
+    {
+      "id": "yufu-shanghai-20270102",
+      "artist": "Yufu 郁夫",
+      "title": "未烊之时 After Hours Vol.2 上海站",
+      "date": "2027-01-02",
+      "time": "20:30",
+      "venue": "星在文化中心 2F未来剧场",
+      "district": "普陀区",
+      "genre": "灵魂乐 / 放克",
+      "price": "预售票 160 元，全价票 180 元，双人票 280 元",
+      "sourceUrl": "https://www.showstart.com/event/318462",
+      "updates": [
+        {
+          "type": "上海站官宣",
+          "at": "2026-12-14T14:00:00+08:00",
+          "sourceUrl": "https://www.sina.cn/news/detail/5376026344689418.html"
+        },
+        {
+          "type": "正式开售",
+          "at": "2026-12-16T12:00:00+08:00",
+          "sourceUrl": "https://www.sina.cn/news/detail/5376026344689418.html"
+        }
+      ]
     }
   ]
 }
