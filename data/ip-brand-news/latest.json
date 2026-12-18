@@ -1,33 +1,542 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-17T01:00:05.450Z",
+  "syncedAt": "2026-12-18T01:05:07.863Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-17T00:59:38.162Z",
-      "success": "2026-12-17T00:59:38.162Z",
+      "attempt": "2026-12-18T01:04:21.661Z",
+      "success": "2026-12-18T01:04:21.661Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-17T00:59:38.162Z",
-      "success": "2026-12-17T00:59:38.162Z",
+      "attempt": "2026-12-18T01:04:21.661Z",
+      "success": "2026-12-18T01:04:21.661Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-17T00:59:38.162Z",
-      "success": "2026-12-17T00:59:38.162Z",
+      "attempt": "2026-12-18T01:04:21.661Z",
+      "success": "2026-12-18T01:04:21.661Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-17T00:59:38.162Z",
-      "success": "2026-12-17T00:59:38.162Z",
+      "attempt": "2026-12-18T01:04:21.661Z",
+      "success": "2026-12-18T01:04:21.661Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "thumbnail": "https://prtimes.jp/i/55569/1090/resize/d55569-1090-9ce1bf8dcd0770e19dd4-29.jpg",
+      "sourceId": "bandai",
+      "title": "万代推出《超级弹丸论破2：再见绝望学园》偶像服装版原创插画周边，18 位角色的插画均由宫谷里沙绘制",
+      "originalTitle": "『スーパーダンガンロンパ２ さよなら絶望学園』より＜アイドル衣装Ver.＞のバンダイオリジナルイラストグッズが登場！イラストレーター宮谷里沙さんによるイラストで18キャラを展開！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001090.000055569.html",
+      "publishedAt": "2026-12-18T01:02:38.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "弹丸论破2",
+        "弹丸论破"
+      ]
+    },
+    {
+      "sourceId": "bandai",
+      "title": "《机动战士高达SEED FREEDOM》《机动新世纪高达X》《机动战士高达ZZ》携手创立于大正二年的老字号宫田织物，推出双面穿棉半缠短袄",
+      "originalTitle": "『機動戦士ガンダムSEED FREEDOM』、『機動新世紀ガンダムX』、『機動戦士ガンダムZZ』より、大正二年創業の老舗、宮田織物とのコラボによる「リバーシブルわた入れ半纏（はんてん）が登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001094.000055569.html",
+      "publishedAt": "2026-12-18T01:00:02.000Z",
+      "region": "日本",
+      "type": "联名",
+      "ips": [
+        "高达系列"
+      ],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 棉袄",
+        "高达 半缠"
+      ]
+    },
+    {
+      "sourceId": "bandai",
+      "title": "迎来十周年的动画《我的英雄学院》确定与「エテルノレシ」推出联名饰品",
+      "originalTitle": "10周年を迎えたアニメ『僕のヒーローアカデミア』と『エテルノレシ』のコラボレーションアクセサリーが発売決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001095.000055569.html",
+      "publishedAt": "2026-12-18T01:00:02.000Z",
+      "region": "日本",
+      "type": "联名",
+      "ips": [],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我的英雄学院 饰品",
+        "我的英雄学院"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《外汇战士久留美》推出 LINE 贴图",
+      "originalTitle": "TVアニメ「FX戦士くるみちゃん」のLINEスタンプが登場！！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009954.000016064.html",
+      "publishedAt": "2026-12-17T08:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "外汇战士久留美 贴图",
+        "外汇战士久留美"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《蓝箱》确定在 AMNIBUS STORE 举办「-green-」快闪店",
+      "originalTitle": "「TVアニメ『アオのハコ』 POP UP SHOP in AMNIBUS STORE -green-」が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009937.000016064.html",
+      "publishedAt": "2026-12-17T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "蓝箱",
+        "青之箱"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《进击的巨人》第三弹快闪店确定将在 LOFT 举办",
+      "originalTitle": "「TVアニメ『進撃の巨人』POP UP STORE in ロフト vol.3」の開催が決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009934.000016064.html",
+      "publishedAt": "2026-12-17T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [
+        "进击的巨人"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "进击的巨人"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《圣斗士星矢》「战斗的背影」主题全新插画随机款亚克力卡等商品预订",
+      "originalTitle": "「聖闘士星矢」の描き下ろし 戦う背中ver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009979.000016064.html",
+      "publishedAt": "2026-12-17T02:02:01.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "圣斗士星矢 亚克力卡",
+        "圣斗士星矢"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《鼻毛真拳》特攻服造型全新插画随机款闪粉徽章等商品预订",
+      "originalTitle": "『ボボボーボ・ボーボボ』の描き下ろし 特攻服ver. トレーディンググリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009970.000016064.html",
+      "publishedAt": "2026-12-17T02:00:57.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "鼻毛真拳 徽章",
+        "鼻毛真拳"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《ジャンケットバンク》国际象棋主题全新插画随机款闪粉徽章等商品预订",
+      "originalTitle": "TVアニメ『ジャンケットバンク』の描き下ろし チェスver. トレーディンググリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009969.000016064.html",
+      "publishedAt": "2026-12-17T01:59:21.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ジャンケットバンク 徽章",
+        "ジャンケットバンク"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《龙珠Z》「步伐」主题全新插画随机款亚克力立牌等商品预订",
+      "originalTitle": "『ドラゴンボールZ』の描き下ろし 歩みver. トレーディングアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009977.000016064.html",
+      "publishedAt": "2026-12-17T01:58:35.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "龙珠系列"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "龙珠Z 立牌",
+        "龙珠Z"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放动画《排球少年!!》Q 版角色打盹造型随机款亚克力立牌等商品预订",
+      "originalTitle": "アニメ「ハイキュー!!」のトレーディング ちびキャラ うたたねver. アクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009968.000016064.html",
+      "publishedAt": "2026-12-17T01:58:31.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "排球少年"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "排球少年 立牌",
+        "排球少年"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放 AMNIBUS RECORDS 推出的《BANANA FISH》原创周边预订",
+      "originalTitle": "「AMNIBUS RECORDS」より『BANANA FISH』のオリジナルアイテムの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009965.000016064.html",
+      "publishedAt": "2026-12-17T01:56:26.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "战栗杀机",
+        "BANANA FISH"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《咒术回战》Q 版角色回眸造型随机款亚克力立牌等商品预订",
+      "originalTitle": "TVアニメ「呪術廻戦」のトレーディング ちびキャラ 振り向きver. アクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009966.000016064.html",
+      "publishedAt": "2026-12-17T01:56:19.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "咒术回战"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "咒术回战 立牌",
+        "咒术回战"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《失忆投捕》和服纸伞造型全新插画随机款亚克力卡等商品预订",
+      "originalTitle": "TVアニメ「忘却バッテリー」の描き下ろし 番傘和装ver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009981.000016064.html",
+      "publishedAt": "2026-12-17T01:54:51.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "失忆投捕 亚克力卡",
+        "失忆投捕"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放动画《我的英雄学院》礼物主题 Q 版角色随机款亚克力立牌等商品预订",
+      "originalTitle": "アニメ『僕のヒーローアカデミア』のプレゼントver. トレーディング ちびキャラ アクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009964.000016064.html",
+      "publishedAt": "2026-12-17T01:52:23.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我的英雄学院 立牌",
+        "我的英雄学院"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放动画《黑塔利亚 World★Stars》打盹主题全新插画随机款亚克力卡等商品预订",
+      "originalTitle": "アニメ「ヘタリア World★Stars」の描き下ろし うたた寝ver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009963.000016064.html",
+      "publishedAt": "2026-12-17T01:52:19.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "黑塔利亚 亚克力卡",
+        "黑塔利亚"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《黄金神威》日式纸伞主题全新插画随机款闪粉徽章等商品预订",
+      "originalTitle": "TVアニメ『ゴールデンカムイ』の描き下ろし 番傘ver. トレーディンググリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009967.000016064.html",
+      "publishedAt": "2026-12-17T01:52:04.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "黄金神威 徽章",
+        "黄金神威"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放动画《怪兽8号》美式复古主题全新插画随机款闪粉徽章等商品预订",
+      "originalTitle": "アニメ『怪獣８号』の描き下ろし アメリカンレトロver. トレーディンググリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009971.000016064.html",
+      "publishedAt": "2026-12-17T01:49:21.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "怪兽8号"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "怪兽8号 徽章",
+        "怪兽8号"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《坂本日常》西装搭配皮草大衣造型全新插画随机款亚克力卡等商品预订",
+      "originalTitle": "TVアニメ『SAKAMOTO DAYS』の描き下ろし スーツ×毛皮コートver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009980.000016064.html",
+      "publishedAt": "2026-12-17T01:48:10.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "坂本日常 亚克力卡",
+        "坂本日常"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《棋魂》黑西装造型全新插画随机款闪粉徽章等商品预订",
+      "originalTitle": "TVアニメ「ヒカルの碁」の描き下ろし 黒スーツver. トレーディンググリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009962.000016064.html",
+      "publishedAt": "2026-12-17T01:44:14.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "棋魂 徽章",
+        "棋魂"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放动画《鬼灭之刃》随机款剧照拍立得照片、第二弹随机款剧照亚克力卡等商品预订",
+      "originalTitle": "アニメ「鬼滅の刃」のトレーディング場面写チェキプリント、トレーディング場面写アクリルカード vol.2などの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009973.000016064.html",
+      "publishedAt": "2026-12-17T01:44:05.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "鬼灭之刃"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "鬼灭之刃 拍立得",
+        "鬼灭之刃 亚克力卡"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《间谍过家家》「一天的开始」主题全新插画随机款闪粉徽章等商品预订",
+      "originalTitle": "TVアニメ『SPY×FAMILY』の描き下ろし 一日のはじまりver. トレーディンググリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009972.000016064.html",
+      "publishedAt": "2026-12-17T01:38:28.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "间谍过家家"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "间谍过家家 徽章",
+        "间谍过家家"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《蓝箱》女生聚会主题全新插画等身挂画等商品预订",
+      "originalTitle": "TVアニメ『アオのハコ』の描き下ろし 女子会ver. 等身大タペストリーなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009974.000016064.html",
+      "publishedAt": "2026-12-17T01:31:50.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "蓝箱 等身挂画",
+        "青之箱 挂画"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《家庭教师HITMAN REBORN!》格纹穿搭主题全新插画随机款亚克力卡等商品预订",
+      "originalTitle": "TVアニメ『家庭教師ヒットマンREBORN!』の描き下ろし チェック柄コーデver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009961.000016064.html",
+      "publishedAt": "2026-12-17T01:30:15.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "家庭教师REBORN 亚克力卡",
+        "家庭教师REBORN"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《火影忍者疾风传》圆窗主题全新插画随机款亚克力照片等商品预订",
+      "originalTitle": "TVアニメ「NARUTO-ナルト- 疾風伝」の描き下ろし 円窓ver. トレーディングアクリルフォトなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009978.000016064.html",
+      "publishedAt": "2026-12-17T01:25:22.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "火影忍者"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "火影忍者疾风传 亚克力照片",
+        "火影忍者"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《石纪元》格纹正装造型全新插画随机款亚克力卡等商品预订",
+      "originalTitle": "TVアニメ「Dr.STONE」の描き下ろし チェック柄×フォーマルver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009975.000016064.html",
+      "publishedAt": "2026-12-17T01:16:16.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "石纪元 亚克力卡",
+        "石纪元"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "动漫原创周边商城 AMNIBUS 开放电视动画《超巡！超条前辈》随机款闪粉徽章、插画卡等商品预订",
