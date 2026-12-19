@@ -1,33 +1,128 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-18T01:05:07.863Z",
+  "syncedAt": "2026-12-19T01:07:24.897Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-18T01:04:21.661Z",
-      "success": "2026-12-18T01:04:21.661Z",
+      "attempt": "2026-12-19T01:06:46.710Z",
+      "success": "2026-12-19T01:06:46.710Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-18T01:04:21.661Z",
-      "success": "2026-12-18T01:04:21.661Z",
+      "attempt": "2026-12-19T01:06:46.710Z",
+      "success": "2026-12-19T01:06:46.710Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-18T01:04:21.661Z",
-      "success": "2026-12-18T01:04:21.661Z",
+      "attempt": "2026-12-19T01:06:46.710Z",
+      "success": "2026-12-19T01:06:46.710Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-18T01:04:21.661Z",
-      "success": "2026-12-18T01:04:21.661Z",
+      "attempt": "2026-12-19T01:06:46.710Z",
+      "success": "2026-12-19T01:06:46.710Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "《灵能百分百 III》快闪店确定将在上海百联造趣场 B1 举办",
+      "originalTitle": "中国にて「『モブサイコ100 III』POP UP SHOP in 上海百联造趣场B1」の開催が決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010001.000016064.html",
+      "publishedAt": "2026-12-18T09:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "灵能百分百",
+        "路人超能100"
+      ]
+    },
+    {
+      "thumbnail": "https://prtimes.jp/i/42572/1117/resize/d42572-1117-ba850cce2f44badc674b-0.png",
+      "sourceId": "gsc",
+      "title": "《猫娘乐园》手游重制版《NEKOPARA Love Project》迎来系列 12 周年纪念促销，全系列作品七折",
+      "originalTitle": "『ネコぱら』スマホ版リメイク『ネコぱら ラブプロジェクト』ネコぱら12周年記念セールで全作30％OFF ！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001117.000042572.html",
+      "publishedAt": "2026-12-18T03:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "GSC"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "猫娘乐园",
+        "NEKOPARA"
+      ]
+    },
+    {
+      "thumbnail": "https://prtimes.jp/i/42572/1116/resize/d42572-1116-02c3670f5ee4a2302766-0.jpg",
+      "sourceId": "gsc",
+      "title": "《地狱乐 Paradise Battle》新玩法「天乱试合」即将开启，公布组建三支队伍参加总力战的玩法详情及 Jump Festa 2027 参展信息",
+      "originalTitle": "『地獄楽 パラダイスバトル』新コンテンツ「天乱試合」まもなく開催！3部隊を編成して挑む総力戦の詳細や「ジャンプフェスタ2027」の出展情報をお届け！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001116.000042572.html",
+      "publishedAt": "2026-12-18T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "GSC"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地狱乐"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "阳光水族馆与电视动画《BanG Dream! MyGO!!!!! // Ave Mujica》确定举办联动活动「迷い星のaquarium」",
+      "originalTitle": "「サンシャイン水族館 × TVアニメ「BanG Dream! MyGO!!!!! // Ave Mujica」 迷い星のaquarium」開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009944.000016064.html",
+      "publishedAt": "2026-12-18T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MyGO",
+        "Ave Mujica"
+      ]
+    },
+    {
+      "sourceId": "bandai",
+      "title": "《机动战士高达》推出以机动战士为设计灵感的条纹领带",
+      "originalTitle": "『機動戦士ガンダム』より、モビルスーツをモチーフにしたストライプタイが登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001082.000055569.html",
+      "publishedAt": "2026-12-18T01:30:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [
+        "高达系列"
+      ],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 领带",
+        "机动战士高达"
+      ]
+    },
     {
       "thumbnail": "https://prtimes.jp/i/55569/1090/resize/d55569-1090-9ce1bf8dcd0770e19dd4-29.jpg",
       "sourceId": "bandai",
