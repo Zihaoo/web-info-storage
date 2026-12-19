@@ -261,7 +261,7 @@
     },
     {
       "id": "yee-shanghai-20261227",
-      "artist": "于意 YEE",
+      "artist": "于意 YEE、小精灵、泰格西",
       "title": "「E」巡演上海站",
       "date": "2026-12-27",
       "time": "20:00",
@@ -688,6 +688,32 @@
           "sourceUrl": "https://weibo.com/2/detail/5376084256490241"
         }
       ]
+    },
+    {
+      "id": "melody-island-shanghai-20261219",
+      "artist": "贾格 JuggShots、虎皮蛋、WYAN王毓千",
+      "title": "旋律岛 mini 音乐节上海站",
+      "date": "2026-12-19",
+      "time": "19:30",
+      "venue": "新歌空间",
+      "district": "长宁区",
+      "genre": "流行",
+      "price": "早鸟票 88 元，全价票 138 元，VIP 票 248 元",
+      "sourceUrl": "https://www.showstart.com/event/315479",
+      "updates": []
+    },
+    {
+      "id": "rubenmccarter-shanghai-20261226",
+      "artist": "rubenmccarter、LimboLimbs、99 God",
+      "title": "「解开那束结」2026巡演上海站",
+      "date": "2026-12-26",
+      "time": "20:00",
+      "venue": "新歌空间",
+      "district": "长宁区",
+      "genre": "独立流行",
+      "price": "预售票 129 元，全价票 169 元，VIP 周边套票 239 元",
+      "sourceUrl": "https://www.showstart.com/event/316412",
+      "updates": []
     }
   ]
 }
