@@ -1,33 +1,296 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-21T00:56:53.374Z",
+  "syncedAt": "2026-12-22T00:58:53.203Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-21T00:56:22.979Z",
-      "success": "2026-12-21T00:56:22.979Z",
+      "attempt": "2026-12-22T00:58:18.472Z",
+      "success": "2026-12-22T00:58:18.472Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-21T00:56:22.979Z",
-      "success": "2026-12-21T00:56:22.979Z",
+      "attempt": "2026-12-22T00:58:18.472Z",
+      "success": "2026-12-22T00:58:18.472Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-21T00:56:22.979Z",
-      "success": "2026-12-21T00:56:22.979Z",
+      "attempt": "2026-12-22T00:58:18.472Z",
+      "success": "2026-12-22T00:58:18.472Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-21T00:56:22.979Z",
-      "success": "2026-12-21T00:56:22.979Z",
+      "attempt": "2026-12-22T00:58:18.472Z",
+      "success": "2026-12-22T00:58:18.472Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《風を継ぐもの》与 JR 东海确定举办「悠游京都」联动活动",
+      "originalTitle": "「TVアニメ「風を継ぐもの」×JR東海　～ゆるり京都巡り～」が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009950.000016064.html",
+      "publishedAt": "2026-12-21T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "風を継ぐもの"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《闪电十一人 英雄们的胜利之路》「步伐」主题全新插画随机款亚克力立牌等商品预订",
+      "originalTitle": "『イナズマイレブン 英雄たちのヴィクトリーロード』の描き下ろし 歩みver. トレーディングアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009994.000016064.html",
+      "publishedAt": "2026-12-21T02:43:22.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "闪电十一人 立牌",
+        "闪电十一人"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《迷宫饭》邮递员造型全新插画随机款迷你亚克力方块等商品预订",
+      "originalTitle": "TVアニメ「ダンジョン飯」の描き下ろし 郵便配達ver. トレーディングアクリルミニブロックなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009987.000016064.html",
+      "publishedAt": "2026-12-21T02:39:51.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "迷宫饭 亚克力方块",
+        "迷宫饭"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《Love Live! 莲之空女学院学园偶像俱乐部》扑克牌花色主题服装全新插画随机款亚克力立牌等商品预订",
+      "originalTitle": "『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』の描き下ろし スートテーマ衣装ver. トレーディングアクリルスタンドなどの受注を開始！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009996.000016064.html",
+      "publishedAt": "2026-12-21T02:07:40.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "莲之空 立牌",
+        "莲之空"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《剧场版 PSYCHO-PASS 心理测量者 PROVIDENCE》「ar-Unity」系列开放预订，设计兼顾日常使用与风格统一",
+      "originalTitle": "『劇場版 PSYCHO-PASS サイコパス PROVIDENCE』から日常で使える統一感をテーマにしたデザインシリーズ「ar-Unity」のアイテムの受注を開始！！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009995.000016064.html",
+      "publishedAt": "2026-12-21T02:01:03.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "心理测量者",
+        "PSYCHO-PASS"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《鬼之花嫁》Ani-Scent 系列线香等商品预订",
+      "originalTitle": "TVアニメ『鬼の花嫁』のAni-Scent お香(インセンススティック)などの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009988.000016064.html",
+      "publishedAt": "2026-12-21T02:00:01.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "鬼之花嫁 线香",
+        "鬼之花嫁"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《莉可丽丝》斗篷造型全新插画等身挂画等商品预订",
+      "originalTitle": "TVアニメ「リコリス・リコイル」の描き下ろし ポンチョスタイルver. 等身大タペストリーなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009982.000016064.html",
+      "publishedAt": "2026-12-21T01:57:48.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "莉可丽丝 等身挂画",
+        "莉可丽丝"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《音击 Re:Fresh》与「ana」的联名周边及《舞萌 DX》多款商品预订",
+      "originalTitle": "『オンゲキ Re:Fresh』×「ana」のコラボレーションアイテム、『maimai でらっくす』の各種商品の受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009997.000016064.html",
+      "publishedAt": "2026-12-21T01:55:47.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "音击",
+        "舞萌DX"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《钻石王牌 actII》第二季耳机造型全新插画系列周边预订",
+      "originalTitle": "TVアニメ『ダイヤのA actII -Second Season-』の描き下ろし ヘッドフォンver. 各種商品などの受注を開始！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009984.000016064.html",
+      "publishedAt": "2026-12-21T01:50:43.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "钻石王牌"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《夏目友人帐》与白金万年笔的联名周边预订",
+      "originalTitle": "TVアニメ「夏目友人帳」×「プラチナ万年筆」のコラボレーションアイテムの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009998.000016064.html",
+      "publishedAt": "2026-12-21T01:50:36.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "夏目友人帐 白金万年笔",
+        "夏目友人帐"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《地缚少年花子君》第二季梦幻可爱中国风造型全新插画随机款亚克力立牌等商品预订",
+      "originalTitle": "TVアニメ「地縛少年花子くん２」の描き下ろし ゆめかわチャイナver. トレーディングアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する『AMNIBUS』にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009992.000016064.html",
+      "publishedAt": "2026-12-21T01:47:33.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地缚少年花子君 立牌",
+        "地缚少年花子君"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《终天教团》与「灸場メロ」的联名周边等商品预订",
+      "originalTitle": "『終天教団』×「灸場メロ」のコラボレーションアイテムなどの予約を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009999.000016064.html",
+      "publishedAt": "2026-12-21T01:46:24.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "终天教团"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《Love Live! 虹咲学园学园偶像同好会》第四次演唱会个人舞台服装版全新插画随机款拍立得照片等商品预订",
+      "originalTitle": "『ラブライブ！虹ヶ咲学園スクールアイドル同好会』の描き下ろし 4thライブ ソロ衣装ver. トレーディングチェキプリントなどの受注開始！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000009990.000016064.html",
+      "publishedAt": "2026-12-21T01:42:49.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "虹咲学园 拍立得",
+        "虹咲学园"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《写らナイんです》随机款亚克力卡、封面插画随机款闪粉徽章等商品预订",
+      "originalTitle": "『写らナイんです』のトレーディングアクリルカード、トレーディング表紙イラストグリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010000.000016064.html",
+      "publishedAt": "2026-12-21T01:13:46.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "写らナイんです 亚克力卡",
+        "写らナイんです 徽章"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "《灵能百分百 III》快闪店确定将在上海百联造趣场 B1 举办",
