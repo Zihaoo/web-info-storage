@@ -1,33 +1,165 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-22T00:58:53.203Z",
+  "syncedAt": "2026-12-23T00:57:02.910Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-22T00:58:18.472Z",
-      "success": "2026-12-22T00:58:18.472Z",
+      "attempt": "2026-12-23T00:56:32.172Z",
+      "success": "2026-12-23T00:56:32.172Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-22T00:58:18.472Z",
-      "success": "2026-12-22T00:58:18.472Z",
+      "attempt": "2026-12-23T00:56:32.172Z",
+      "success": "2026-12-23T00:56:32.172Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-22T00:58:18.472Z",
-      "success": "2026-12-22T00:58:18.472Z",
+      "attempt": "2026-12-23T00:56:32.172Z",
+      "success": "2026-12-23T00:56:32.172Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-22T00:58:18.472Z",
-      "success": "2026-12-22T00:58:18.472Z",
+      "attempt": "2026-12-23T00:56:32.172Z",
+      "success": "2026-12-23T00:56:32.172Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "初音未来「魔法未来 2026」大号亚克力立牌在动漫原创周边商城 AMNIBUS 开放预订",
+      "originalTitle": "初音ミク「マジカルミライ 2026」の「マジカルミライ 2026 BIGアクリルスタンド」の予約を開始！！アニメ・漫画のオリジナルグッズを予約する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010007.000016064.html",
+      "publishedAt": "2026-12-22T02:07:11.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "初音未来 立牌",
+        "魔法未来 立牌"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放动画《グロウアップショウ ～ひまわりのサーカス団～》向日葵马戏团尼龙夹克等商品预订",
+      "originalTitle": "アニメ「グロウアップショウ ～ひまわりのサーカス団～」のひまわりサーカス ナイロンジャケットなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010006.000016064.html",
+      "publishedAt": "2026-12-22T01:35:43.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "向日葵马戏团 夹克",
+        "向日葵马戏团"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《炎の闘球女 ドッジ弾子》线上抽奖开售",
+      "originalTitle": "TVアニメ「炎の闘球女　ドッジ弾子」オンラインくじが販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010008.000016064.html",
+      "publishedAt": "2026-12-22T01:32:07.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "躲避球弹子"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《MILGRAM》琴子生日主题第三弹 A6 亚克力画板等商品预订，采用全新绘制的插画",
+      "originalTitle": "『MILGRAM -ミルグラム-』の描き下ろし コトコ バースデーver. 第3弾 A6アクリルパネルなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010004.000016064.html",
+      "publishedAt": "2026-12-22T01:27:42.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MILGRAM 琴子 亚克力画板",
+        "MILGRAM 琴子"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放动画《约会大作战F Last Date》海滩约会主题 F3 号画布板等商品预订，采用全新绘制的插画",
+      "originalTitle": "アニメ「デート・ア・ライブF Last Date」の描き下ろし ビーチデートver. F3号キャンバスボードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010005.000016064.html",
+      "publishedAt": "2026-12-22T01:23:39.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "约会大作战 画布板",
+        "约会大作战"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《#ゾンビさがしてます》随机款剧照徽章、随机款剧照 Ani-Frame 等商品预订",
+      "originalTitle": "TVアニメ『#ゾンビさがしてます』のトレーディング 場面写 缶バッジ、トレーディング 場面写 Ani-Frameなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010003.000016064.html",
+      "publishedAt": "2026-12-22T01:20:20.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "#ゾンビさがしてます 徽章",
+        "#ゾンビさがしてます"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《狼与香辛料 MERCHANT MEETS THE WISE WOLF》多款周边预订，采用全新绘制的赫萝插画",
+      "originalTitle": "TVアニメ『狼と香辛料 MERCHANT MEETS THE WISE WOLF』の描き下ろし ホロ 各種商品の受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010002.000016064.html",
+      "publishedAt": "2026-12-22T01:12:48.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "狼与香辛料 赫萝",
+        "赫萝"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "电视动画《風を継ぐもの》与 JR 东海确定举办「悠游京都」联动活动",
