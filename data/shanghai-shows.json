@@ -714,6 +714,30 @@
       "price": "预售票 129 元，全价票 169 元，VIP 周边套票 239 元",
       "sourceUrl": "https://www.showstart.com/event/316412",
       "updates": []
+    },
+    {
+      "id": "st-vincent-shanghai-20270120",
+      "artist": "St. Vincent、陈婧霏（特别嘉宾）",
+      "title": "St. Vincent 2027 上海专场",
+      "date": "2027-01-20",
+      "time": "19:30",
+      "venue": "回响之地·前滩馆",
+      "district": "浦东新区",
+      "genre": "流行 / 独立摇滚",
+      "price": "预售票 566 元，全价票 666 元，VIP 票 888 元",
+      "sourceUrl": "https://www.showstart.com/event/317782",
+      "updates": [
+        {
+          "type": "上海站官宣",
+          "at": "2026-12-08T18:00:00+08:00",
+          "sourceUrl": "https://weibo.com/2/detail/5373912469997301"
+        },
+        {
+          "type": "正式开售",
+          "at": "2026-12-11T12:00:00+08:00",
+          "sourceUrl": "https://weibo.com/2/detail/5373912469997301"
+        }
+      ]
     }
   ]
 }
