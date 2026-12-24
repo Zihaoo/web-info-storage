@@ -1,33 +1,107 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-23T00:57:02.910Z",
+  "syncedAt": "2026-12-24T01:05:53.470Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-23T00:56:32.172Z",
-      "success": "2026-12-23T00:56:32.172Z",
+      "attempt": "2026-12-24T01:05:25.195Z",
+      "success": "2026-12-24T01:05:25.195Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-23T00:56:32.172Z",
-      "success": "2026-12-23T00:56:32.172Z",
+      "attempt": "2026-12-24T01:05:25.195Z",
+      "success": "2026-12-24T01:05:25.195Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-23T00:56:32.172Z",
-      "success": "2026-12-23T00:56:32.172Z",
+      "attempt": "2026-12-24T01:05:25.195Z",
+      "success": "2026-12-24T01:05:25.195Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-23T00:56:32.172Z",
-      "success": "2026-12-23T00:56:32.172Z",
+      "attempt": "2026-12-24T01:05:25.195Z",
+      "success": "2026-12-24T01:05:25.195Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《魔卡少女樱 透明牌篇》随机款剧照闪粉徽章等商品预订",
+      "originalTitle": "『カードキャプターさくら クリアカード編』のトレーディング場面写グリッター缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010012.000016064.html",
+      "publishedAt": "2026-12-23T02:53:11.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "魔卡少女樱 徽章",
+        "百变小樱 徽章"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《でびるコネクショん》与 A:code 的联名周边预订",
+      "originalTitle": "『でびるコネクショん』×「A:code」のコラボレーションアイテムの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010009.000016064.html",
+      "publishedAt": "2026-12-23T02:39:13.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "でびるコネクショん"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放动画《赛马娘 芦毛灰姑娘》grunge CANVAS 系列随机款亚克力钥匙扣等商品预订",
+      "originalTitle": "アニメ『ウマ娘 シンデレラグレイ』のトレーディング grunge CANVAS アクリルキーホルダーなどの受注を開始！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010013.000016064.html",
+      "publishedAt": "2026-12-23T01:07:55.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "赛马娘 钥匙扣",
+        "芦毛灰姑娘 钥匙扣"
+      ]
+    },
+    {
+      "sourceId": "bandai",
+      "title": "《TIGER & BUNNY》携手 THE KISS 推出十五周年纪念饰品，以戒指和项链呈现虎彻与巴纳比之间的羁绊",
+      "originalTitle": "『TIGER & BUNNY』15周年を記念したTHE KISSとのコラボアクセサリーが登場！虎徹とバーナビー、2人の絆を表現したリングとネックレス",
+      "url": "https://prtimes.jp/main/html/rd/p/000001099.000055569.html",
+      "publishedAt": "2026-12-23T01:00:03.000Z",
+      "region": "日本",
+      "type": "联名",
+      "ips": [],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "虎兔英雄传 戒指",
+        "虎兔英雄传 项链"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "初音未来「魔法未来 2026」大号亚克力立牌在动漫原创周边商城 AMNIBUS 开放预订",
