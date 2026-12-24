@@ -738,6 +738,45 @@
           "sourceUrl": "https://weibo.com/2/detail/5373912469997301"
         }
       ]
+    },
+    {
+      "id": "nigel-tay-the-choir-shanghai-20261224",
+      "artist": "Nigel Tay、The Choir!",
+      "title": "星遇暖冬夜",
+      "date": "2026-12-24",
+      "time": "19:00",
+      "venue": "JZ Club",
+      "district": "徐汇区",
+      "genre": "爵士 / R&B",
+      "price": "S 区单人票 198 元",
+      "sourceUrl": "https://www.showstart.com/event/317421",
+      "updates": []
+    },
+    {
+      "id": "the-divas-legacy-shanghai-20261224-1930",
+      "artist": "Revetta Conley",
+      "title": "The Divas Legacy｜欧美天后金曲之夜",
+      "date": "2026-12-24",
+      "time": "19:30",
+      "venue": "林肯爵士乐上海中心",
+      "district": "黄浦区",
+      "genre": "R&B / Soul",
+      "price": "单人含饮品票 388 元，双人内场含餐票 899 元",
+      "sourceUrl": "https://www.showstart.com/event/318142",
+      "updates": []
+    },
+    {
+      "id": "the-divas-legacy-shanghai-20261224-2130",
+      "artist": "Revetta Conley",
+      "title": "The Divas Legacy｜欧美天后金曲之夜",
+      "date": "2026-12-24",
+      "time": "21:30",
+      "venue": "林肯爵士乐上海中心",
+      "district": "黄浦区",
+      "genre": "R&B / Soul",
+      "price": "单人含饮品票 388 元",
+      "sourceUrl": "https://www.showstart.com/event/318142",
+      "updates": []
     }
   ]
 }
