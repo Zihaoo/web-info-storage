@@ -1,33 +1,220 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-24T01:05:53.470Z",
+  "syncedAt": "2026-12-25T01:02:24.488Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-24T01:05:25.195Z",
-      "success": "2026-12-24T01:05:25.195Z",
+      "attempt": "2026-12-25T01:01:54.983Z",
+      "success": "2026-12-25T01:01:54.983Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-24T01:05:25.195Z",
-      "success": "2026-12-24T01:05:25.195Z",
+      "attempt": "2026-12-25T01:01:54.983Z",
+      "success": "2026-12-25T01:01:54.983Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-24T01:05:25.195Z",
-      "success": "2026-12-24T01:05:25.195Z",
+      "attempt": "2026-12-25T01:01:54.983Z",
+      "success": "2026-12-25T01:01:54.983Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-24T01:05:25.195Z",
-      "success": "2026-12-24T01:05:25.195Z",
+      "attempt": "2026-12-25T01:01:54.983Z",
+      "success": "2026-12-25T01:01:54.983Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "bandai",
+      "title": "《机动战士高达》与「かまわぬ」推出迎新年限定商品，元旦起在门店发售",
+      "originalTitle": "≪迎春限定≫『機動戦士ガンダム』と「かまわぬ」から新商品が登場！元旦より店頭にて発売！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001097.000055569.html",
+      "publishedAt": "2026-12-25T01:00:03.000Z",
+      "region": "日本",
+      "type": "新品",
+      "ips": [
+        "高达系列"
+      ],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "机动战士高达",
+        "高达"
+      ]
+    },
+    {
+      "thumbnail": "https://prtimes.jp/i/42572/1115/resize/d42572-1115-c68531a6ef86cbf2c9ba-12.jpg",
+      "sourceId": "gsc",
+      "title": "动画《野原广志 午餐的流派》推出野原广志 figma 可动人偶",
+      "originalTitle": "アニメ『野原ひろし 昼メシの流儀』より、「野原ひろし」がfigmaになって登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001115.000042572.html",
+      "publishedAt": "2026-12-24T03:10:39.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "GSC"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "野原广志 figma",
+        "野原广志 可动人偶"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《DJMAX RESPECT V》第二弹快闪店确定在 AMNIBUS STORE -white- 举办",
+      "originalTitle": "「『DJMAX RESPECT V』 POP UP SHOP vol.2 in AMNIBUS STORE -white-」が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010011.000016064.html",
+      "publishedAt": "2026-12-24T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "DJMAX RESPECT V",
+        "DJMAX"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动画《我的英雄学院》Ani-Art VIVID LABEL 系列确定在 animate 开展抢先预订活动",
+      "originalTitle": "「アニメ『僕のヒーローアカデミア』Ani-Art VIVID LABEL アニメイト先行予約キャンペーン」が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010010.000016064.html",
+      "publishedAt": "2026-12-24T03:00:02.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我的英雄学院"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "arti-mate 的电视动画《狼与香辛料 MERCHANT MEETS THE WISE WOLF》原创服饰与杂货确定在 animate 独家发售",
+      "originalTitle": "TVアニメ『狼と香辛料 MERCHANT MEETS THE WISE WOLF』から「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009993.000016064.html",
+      "publishedAt": "2026-12-24T03:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "狼与香辛料 服饰",
+        "狼与香辛料"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "animate 确定举办剧场版《佐贺偶像是传奇 ゆめぎんがパラダイス》主题活动",
+      "originalTitle": "「劇場版『ゾンビランドサガ ゆめぎんがパラダイス』アニメイトフェア」が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009985.000016064.html",
+      "publishedAt": "2026-12-24T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "佐贺偶像是传奇"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "arma bianca 与 animate 的联合品牌 arti-mate 将推出《游戏人生》原创服饰与杂货，由 animate 独家发售",
+      "originalTitle": "『ノーゲーム・ノーライフ』から「arma bianca」 × 「アニメイト」の共同ブランド「arti-mate」によるオリジナルアパレル、雑貨のアニメイト限定販売が決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009989.000016064.html",
+      "publishedAt": "2026-12-24T03:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "游戏人生 服饰",
+        "游戏人生"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《四驱兄弟》确定在 AMNIBUS STORE -blue- 举办快闪店",
+      "originalTitle": "TVアニメ「爆走兄弟レッツ＆ゴー!!」 POP UP SHOP in AMNIBUS STORE -blue-が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009991.000016064.html",
+      "publishedAt": "2026-12-24T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "四驱兄弟"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "为纪念《新乌龙派出所》动画于 4 月播出，AMNIBUS STORE -blue- 将举办主题快闪店",
+      "originalTitle": "「『新こちら葛飾区亀有公園前派出所(新こち亀)アニメ4月放送記念』 POP UP SHOP in AMNIBUS STORE -blue-」が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009983.000016064.html",
+      "publishedAt": "2026-12-24T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "新乌龙派出所",
+        "乌龙派出所"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《轻音少女！》Ani-Art 系列确定在 animate 开展抢先预订活动",
+      "originalTitle": "『けいおん！』Ani-Art アニメイト先行予約キャンペーンが開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000009986.000016064.html",
+      "publishedAt": "2026-12-24T03:00:02.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "轻音少女"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "动漫原创周边商城 AMNIBUS 开放《魔卡少女樱 透明牌篇》随机款剧照闪粉徽章等商品预订",
