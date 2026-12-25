@@ -777,6 +777,32 @@
       "price": "单人含饮品票 388 元",
       "sourceUrl": "https://www.showstart.com/event/318142",
       "updates": []
+    },
+    {
+      "id": "the-art-of-smooth-shanghai-20261225-1930",
+      "artist": "Revetta Conley",
+      "title": "The Art of Smooth｜经典爵士与灵魂之夜",
+      "date": "2026-12-25",
+      "time": "19:30",
+      "venue": "林肯爵士乐上海中心",
+      "district": "黄浦区",
+      "genre": "Smooth Jazz / Soul",
+      "price": "单人含饮品票 388 元",
+      "sourceUrl": "https://www.showstart.com/event/318143",
+      "updates": []
+    },
+    {
+      "id": "the-art-of-smooth-shanghai-20261225-2130",
+      "artist": "Revetta Conley",
+      "title": "The Art of Smooth｜经典爵士与灵魂之夜",
+      "date": "2026-12-25",
+      "time": "21:30",
+      "venue": "林肯爵士乐上海中心",
+      "district": "黄浦区",
+      "genre": "Smooth Jazz / Soul",
+      "price": "单人含饮品票 388 元",
+      "sourceUrl": "https://www.showstart.com/event/318143",
+      "updates": []
     }
   ]
 }
