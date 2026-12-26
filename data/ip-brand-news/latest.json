@@ -1,33 +1,128 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-25T01:02:24.488Z",
+  "syncedAt": "2026-12-26T01:00:37.271Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-25T01:01:54.983Z",
-      "success": "2026-12-25T01:01:54.983Z",
+      "attempt": "2026-12-26T01:00:15.153Z",
+      "success": "2026-12-26T01:00:15.153Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-25T01:01:54.983Z",
-      "success": "2026-12-25T01:01:54.983Z",
+      "attempt": "2026-12-26T01:00:15.153Z",
+      "success": "2026-12-26T01:00:15.153Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-25T01:01:54.983Z",
-      "success": "2026-12-25T01:01:54.983Z",
+      "attempt": "2026-12-26T01:00:15.153Z",
+      "success": "2026-12-26T01:00:15.153Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-25T01:01:54.983Z",
-      "success": "2026-12-25T01:01:54.983Z",
+      "attempt": "2026-12-26T01:00:15.153Z",
+      "success": "2026-12-26T01:00:15.153Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "小学馆少女漫画杂志《Cheese!》30 周年纪念快闪店确定在 AMNIBUS STORE -green- 举办",
+      "originalTitle": "小学館少女漫画雑誌「Cheese！」30th Anniversary POP UP SHOP in AMNIBUS STORE -green-が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010029.000016064.html",
+      "publishedAt": "2026-12-25T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "Cheese 漫画杂志"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动画《人鱼的旋律》确定在 AMNIBUS STORE -white- 举办快闪店",
+      "originalTitle": "アニメ「ぴちぴちピッチ」 POP UP SHOP in AMNIBUS STORE -white-が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010016.000016064.html",
+      "publishedAt": "2026-12-25T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "人鱼的旋律",
+        "唱K小鱼仙"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动画《我的英雄学院》与读卖乐园确定举办联动活动「在读卖乐园 PLUS ULTRA！」",
+      "originalTitle": "アニメ“ヒロアカ”と「よみうりランド」のコラボイベント「アニメ『僕のヒーローアカデミア』 in よみうりランド ～よみランでPLUS ULTRA！～」が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010015.000016064.html",
+      "publishedAt": "2026-12-25T03:00:02.000Z",
+      "region": "日本",
+      "type": "联名",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我的英雄学院"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "阳光水族馆与电视动画《BanG Dream! MyGO!!!!! // Ave Mujica》公布联动活动「迷い星のaquarium」详情",
+      "originalTitle": "「サンシャイン水族館 × TVアニメ「BanG Dream! MyGO!!!!! // Ave Mujica」 迷い星のaquarium」詳細公開！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010014.000016064.html",
+      "publishedAt": "2026-12-25T03:00:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "MyGO",
+        "Ave Mujica"
+      ]
+    },
+    {
+      "thumbnail": "https://prtimes.jp/i/55569/1108/resize/d55569-1108-d29e9ac963a2f1bab496-0.jpg",
+      "sourceId": "bandai",
+      "title": "STRICT-G 公布高达商品福袋发售信息",
+      "originalTitle": "STRICT-Gより、ガンダム商品 ハッピーバッグ販売のお知らせ",
+      "url": "https://prtimes.jp/main/html/rd/p/000001108.000055569.html",
+      "publishedAt": "2026-12-25T01:30:02.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [
+        "高达系列"
+      ],
+      "brands": [
+        "万代"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "高达 福袋",
+        "高达"
+      ]
+    },
     {
       "sourceId": "bandai",
       "title": "《机动战士高达》与「かまわぬ」推出迎新年限定商品，元旦起在门店发售",
