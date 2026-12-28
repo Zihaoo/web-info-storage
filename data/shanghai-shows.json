@@ -803,6 +803,45 @@
       "price": "单人含饮品票 388 元",
       "sourceUrl": "https://www.showstart.com/event/318143",
       "updates": []
+    },
+    {
+      "id": "siye-raw-shanghai-20270101",
+      "artist": "冯政 FireDrippin、FAKE持续输出",
+      "title": "肆野RAW说唱派对上海站鱼专场",
+      "date": "2027-01-01",
+      "time": "19:30",
+      "venue": "ENCORE意空间见",
+      "district": "徐汇区",
+      "genre": "Hip-Hop",
+      "price": "早鸟票 68 元，全价票 88 元，VIP 票 128 元，绷绷票 368 元",
+      "sourceUrl": "https://www.showstart.com/event/318090",
+      "updates": []
+    },
+    {
+      "id": "planx-shanghai-20270109",
+      "artist": "尹伟泽、ZAVIS、Three thousand***三千",
+      "title": "PLANX说唱派对",
+      "date": "2027-01-09",
+      "time": "19:30",
+      "venue": "ENCORE意空间见",
+      "district": "徐汇区",
+      "genre": "Hip-Hop",
+      "price": "早鸟票 118 元，普通票 158 元，VIP 票 258 元，双人票 288 元",
+      "sourceUrl": "https://www.showstart.com/event/317324",
+      "updates": []
+    },
+    {
+      "id": "guazhelingfeng-shanghai-20270124",
+      "artist": "卦者灵风",
+      "title": "卦者灵风十周年纪念场《灵风大楼》",
+      "date": "2027-01-24",
+      "time": "20:00",
+      "venue": "ENCORE意空间见",
+      "district": "徐汇区",
+      "genre": "Hip-Hop",
+      "price": "专员票 238 元，总监票 298 元，合伙人票 518 元",
+      "sourceUrl": "https://www.showstart.com/event/315697",
+      "updates": []
     }
   ]
 }
