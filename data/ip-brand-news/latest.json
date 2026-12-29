@@ -1,33 +1,261 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-28T01:02:23.606Z",
+  "syncedAt": "2026-12-29T01:03:44.601Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-28T01:01:56.406Z",
-      "success": "2026-12-28T01:01:56.406Z",
+      "attempt": "2026-12-29T01:03:12.488Z",
+      "success": "2026-12-29T01:03:12.488Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-28T01:01:56.406Z",
-      "success": "2026-12-28T01:01:56.406Z",
+      "attempt": "2026-12-29T01:03:12.488Z",
+      "success": "2026-12-29T01:03:12.488Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-28T01:01:56.406Z",
-      "success": "2026-12-28T01:01:56.406Z",
+      "attempt": "2026-12-29T01:03:12.488Z",
+      "success": "2026-12-29T01:03:12.488Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-28T01:01:56.406Z",
-      "success": "2026-12-28T01:01:56.406Z",
+      "attempt": "2026-12-29T01:03:12.488Z",
+      "success": "2026-12-29T01:03:12.488Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "动画《主播女孩重度依赖》NOEMIE 联名版周边采用全新绘制的插画，现已在动漫原创周边商城 AMNIBUS 开放预订",
+      "originalTitle": "アニメ「NEEDY GIRL OVERDOSE」の描き下ろし NOEMIE Collaboration ver.各種商品などの受注を開始！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010020.000016064.html",
+      "publishedAt": "2026-12-28T02:21:00.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "主播女孩重度依赖 NOEMIE",
+        "主播女孩重度依赖"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《SMELL》运动风随机款亚克力立牌等商品采用ながべ老师全新绘制的插画，现已在动漫原创周边商城 AMNIBUS 开放预订",
+      "originalTitle": "『SMELL』のながべ先生 描き下ろし スポーティーver. トレーディングアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010031.000016064.html",
+      "publishedAt": "2026-12-28T02:12:23.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "SMELL 亚克力立牌",
+        "SMELL"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《玩偶游戏》冬日出游穿搭主题全新插画随机款闪粉徽章等商品预订",
+      "originalTitle": "『こどものおもちゃ』の描き下ろし 冬のお出かけコーデver. トレーディンググリッター缶バッジなどの予約を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010021.000016064.html",
+      "publishedAt": "2026-12-28T02:08:22.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "玩偶游戏 徽章",
+        "玩偶游戏"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《银魂》羽织和服造型全新插画随机款亚克力片等商品预订",
+      "originalTitle": "TVアニメ『銀魂』の描き下ろし 羽織和装ver. トレーディングアクリルシートなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010024.000016064.html",
+      "publishedAt": "2026-12-28T02:03:24.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "银魂"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "银魂 亚克力片",
+        "银魂"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《忍者乱太郎》角色集合款透明多用途收纳袋，以及采用「大家一起向前走」主题全新插画的旋转亚克力立牌等商品预订",
+      "originalTitle": "『忍たま乱太郎』の集合 クリアマルチケース、描き下ろし みんなで歩むの段ver. スピンアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010019.000016064.html",
+      "publishedAt": "2026-12-28T02:02:37.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "忍者乱太郎 收纳袋",
+        "忍者乱太郎 立牌"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《来自深渊》剧场系列第一部《觉醒的神秘》花店主题线上抽奖开售，采用全新绘制的插画",
+      "originalTitle": "『劇場シリーズ【第一部】メイドインアビス 目覚める神秘』 描き下ろし 花屋ver. オンラインくじが販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010022.000016064.html",
+      "publishedAt": "2026-12-28T02:00:23.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "来自深渊"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《冰之城墙》Ani-Art aqua label 系列随机款亚克力立牌等商品预订",
+      "originalTitle": "TVアニメ『氷の城壁』のトレーディング Ani-Art aqua label アクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010032.000016064.html",
+      "publishedAt": "2026-12-28T01:56:22.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "冰之城墙 立牌",
+        "冰之城墙"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《冷淡的佐藤同学只对我撒娇》佐藤小春单人场景图随机款徽章等商品预订",
+      "originalTitle": "『塩対応の佐藤さんが俺にだけ甘い』のトレーディング 佐藤こはるオンリー 場面写缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010028.000016064.html",
+      "publishedAt": "2026-12-28T01:54:09.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "佐藤小春 徽章",
+        "冷淡的佐藤同学"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "《梦色糕点师》女仆与管家造型随机款迷你亚克力方块等商品采用松本夏实老师全新绘制的插画，现已在动漫原创周边商城 AMNIBUS 开放预订",
+      "originalTitle": "『夢色パティシエール』の松本夏実先生 描き下ろし メイド&執事ver. トレーディングアクリルミニブロックなどの予約を開始いたしました！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010023.000016064.html",
+      "publishedAt": "2026-12-28T01:49:28.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "梦色糕点师 亚克力方块",
+        "梦色糕点师"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《四月是你的谎言》第三弹随机款剧照徽章、随机款剧照插画卡等商品预订",
+      "originalTitle": "TVアニメ「四月は君の嘘」のトレーディング 場面写 缶バッジ vol.3、トレーディング 場面写 イラストカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010025.000016064.html",
+      "publishedAt": "2026-12-28T01:47:17.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "四月是你的谎言 徽章",
+        "四月是你的谎言 插画卡"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《你好，我是受到心上人委托制作媚药的魔女。》大号亚克力立牌等商品预订",
+      "originalTitle": "TVアニメ「どうも、好きな人に惚れ薬を依頼された魔女です。」のBIGアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010026.000016064.html",
+      "publishedAt": "2026-12-28T01:45:06.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "受到心上人委托制作媚药的魔女 立牌"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《魔法少女育成计划 restart》随机款角色档案亚克力卡、随机款剧照徽章等商品预订",
+      "originalTitle": "「魔法少女育成計画restart」のトレーディングプロフィールアクリルカード、トレーディング場面写缶バッジなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010030.000016064.html",
+      "publishedAt": "2026-12-28T01:38:44.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "魔法少女育成计划 亚克力卡",
+        "魔法少女育成计划 徽章"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "小学馆少女漫画杂志《Cheese!》30 周年纪念快闪店确定在 AMNIBUS STORE -green- 举办",
