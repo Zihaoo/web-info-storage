@@ -1,33 +1,302 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-29T01:03:44.601Z",
+  "syncedAt": "2026-12-30T00:57:36.249Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-29T01:03:12.488Z",
-      "success": "2026-12-29T01:03:12.488Z",
+      "attempt": "2026-12-30T00:57:06.889Z",
+      "success": "2026-12-30T00:57:06.889Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-29T01:03:12.488Z",
-      "success": "2026-12-29T01:03:12.488Z",
+      "attempt": "2026-12-30T00:57:06.889Z",
+      "success": "2026-12-30T00:57:06.889Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-29T01:03:12.488Z",
-      "success": "2026-12-29T01:03:12.488Z",
+      "attempt": "2026-12-30T00:57:06.889Z",
+      "success": "2026-12-30T00:57:06.889Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-29T01:03:12.488Z",
-      "success": "2026-12-29T01:03:12.488Z",
+      "attempt": "2026-12-30T00:57:06.889Z",
+      "success": "2026-12-30T00:57:06.889Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "thumbnail": "https://prtimes.jp/i/42572/1121/resize/d42572-1121-d1857318f5fe2839242e-0.png",
+      "sourceId": "gsc",
+      "title": "《猫娘乐园》12 周年网络电台年末特别节目「ネコらじ」公布新活动及福利，参与活动最多可获 90 抽的抽卡券",
+      "originalTitle": "WEBラジオ『ネコぱら12周年記念 年末特番 ネコらじ』にて最新情報を発表！新イベント、最大90連分のガチャチケットがもらえるキャンペーンを開催！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001121.000042572.html",
+      "publishedAt": "2026-12-29T10:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "GSC"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "猫娘乐园",
+        "NEKOPARA"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《进击的巨人》Ani-Art twinkle label 系列满版印花 T 恤等商品预订",
+      "originalTitle": "TVアニメ『進撃の巨人』のAni-Art twinkle label フルグラフィックTシャツなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010051.000016064.html",
+      "publishedAt": "2026-12-29T04:22:12.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "进击的巨人"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "进击的巨人 T恤",
+        "进击的巨人"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《前桥魔女》花祭主题全新插画随机款亚克力立牌等商品预订",
+      "originalTitle": "『前橋ウィッチーズ』の描き下ろし 花祭りver. トレーディングアクリルスタンドなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010042.000016064.html",
+      "publishedAt": "2026-12-29T01:32:45.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "前桥魔女 立牌",
+        "前桥魔女"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《我推的孩子》购物主题全新插画随机款拍立得照片等商品预订",
+      "originalTitle": "TVアニメ『【推しの子】』の【推しの子】 描き下ろし ショッピングver. トレーディング チェキプリントなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010045.000016064.html",
+      "publishedAt": "2026-12-29T01:32:21.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "我推的孩子"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "我推的孩子 拍立得",
+        "我推的孩子"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放彩虹社与 ZIPPO、Ani-Scent 的联名周边预订",
+      "originalTitle": "『にじさんじ』×「ZIPPO」・「Ani-Scent」のコラボレーションアイテムの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010040.000016064.html",
+      "publishedAt": "2026-12-29T01:30:41.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "彩虹社 ZIPPO",
+        "彩虹社"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《DARK MACHINE THE ANIMATION》线上抽奖开售",
+      "originalTitle": "TVアニメ『DARK MACHINE THE ANIMATION』 オンラインくじが販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010047.000016064.html",
+      "publishedAt": "2026-12-29T01:25:19.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "DARK MACHINE"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《驱魔少年》坐姿毛绒玩偶预订",
+      "originalTitle": "『D.Gray-man』のおすわりぬいぐるみの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010043.000016064.html",
+      "publishedAt": "2026-12-29T01:24:54.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "驱魔少年 毛绒玩偶",
+        "驱魔少年"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《ネガティヴハッピィ》与 ARMAGRAPH 的联名周边预订",
+      "originalTitle": "『ネガティヴハッピィ』×「ARMAGRAPH」のコラボレーションアイテムの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010046.000016064.html",
+      "publishedAt": "2026-12-29T01:20:43.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "ネガティヴハッピィ"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "电视动画《#ゾンビさがしてます》线上抽奖开售",
+      "originalTitle": "TVアニメ『#ゾンビさがしてます』 オンラインくじが販売開始！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010041.000016064.html",
+      "publishedAt": "2026-12-29T01:19:29.000Z",
+      "region": "日本",
+      "type": "其他",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "#ゾンビさがしてます"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《黄泉使者》Q 版角色可拼接随机款亚克力立牌、随机款亚克力摆件等商品预订",
+      "originalTitle": "TVアニメ「黄泉のツガイ」のトレーディング ちびキャラ つながるアクリルスタンド、トレーディングアクリルマスコットなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010039.000016064.html",
+      "publishedAt": "2026-12-29T01:18:07.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "黄泉使者 立牌",
+        "黄泉使者"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《守护甜心！》随机款亚克力摆件、第六弹原作漫画分镜随机款徽章等商品预订",
+      "originalTitle": "『しゅごキャラ！』のトレーディングアクリルマスコット、トレーディング原作コマ缶バッジ vol.6などの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010033.000016064.html",
+      "publishedAt": "2026-12-29T01:18:03.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "守护甜心 亚克力摆件",
+        "守护甜心 徽章"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放电视动画《夏目友人帐》打盹主题全新插画随机款亚克力卡等商品预订",
+      "originalTitle": "TVアニメ「夏目友人帳」の描き下ろし うたた寝ver. トレーディングアクリルカードなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010048.000016064.html",
+      "publishedAt": "2026-12-29T01:15:36.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "夏目友人帐 亚克力卡",
+        "夏目友人帐"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《约会大作战》KADOMIX 版随机款拍立得照片等商品预订",
+      "originalTitle": "『デート・ア・ライブ』のKADOMIX ver. トレーディング チェキプリントなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010038.000016064.html",
+      "publishedAt": "2026-12-29T01:12:29.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "约会大作战 拍立得",
+        "约会大作战"
+      ]
+    },
+    {
+      "sourceId": "amnibus",
+      "title": "动漫原创周边商城 AMNIBUS 开放《葬送的芙莉莲》lette-graph 系列随机款亚克力摆件等商品预订",
+      "originalTitle": "『葬送のフリーレン』のトレーディング lette-graph アクリルマスコットなどの受注を開始！！アニメ・漫画のオリジナルグッズを販売する「AMNIBUS」にて",
+      "url": "https://prtimes.jp/main/html/rd/p/000010050.000016064.html",
+      "publishedAt": "2026-12-29T01:08:02.000Z",
+      "region": "日本",
+      "type": "预售",
+      "ips": [
+        "葬送的芙莉莲"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "葬送的芙莉莲 亚克力摆件",
+        "芙莉莲"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "动画《主播女孩重度依赖》NOEMIE 联名版周边采用全新绘制的插画，现已在动漫原创周边商城 AMNIBUS 开放预订",
