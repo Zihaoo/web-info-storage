@@ -1,33 +1,55 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-30T00:57:36.249Z",
+  "syncedAt": "2026-12-31T01:04:39.096Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-30T00:57:06.889Z",
-      "success": "2026-12-30T00:57:06.889Z",
+      "attempt": "2026-12-31T01:04:15.478Z",
+      "success": "2026-12-31T01:04:15.478Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-30T00:57:06.889Z",
-      "success": "2026-12-30T00:57:06.889Z",
+      "attempt": "2026-12-31T01:04:15.478Z",
+      "success": "2026-12-31T01:04:15.478Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-30T00:57:06.889Z",
-      "success": "2026-12-30T00:57:06.889Z",
+      "attempt": "2026-12-31T01:04:15.478Z",
+      "success": "2026-12-31T01:04:15.478Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-30T00:57:06.889Z",
-      "success": "2026-12-30T00:57:06.889Z",
+      "attempt": "2026-12-31T01:04:15.478Z",
+      "success": "2026-12-31T01:04:15.478Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "amnibus",
+      "title": "《明日方舟：终末地》与东武动物公园确定举办联动活动",
+      "originalTitle": "「『アークナイツ：エンドフィールド』 × 東武動物公園」が開催決定！",
+      "url": "https://prtimes.jp/main/html/rd/p/000010018.000016064.html",
+      "publishedAt": "2026-12-30T03:00:02.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [
+        "明日方舟"
+      ],
+      "brands": [
+        "AMNIBUS",
+        "ARMABIANCA",
+        "明日方舟"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "明日方舟终末地",
+        "终末地"
+      ]
+    },
     {
       "thumbnail": "https://prtimes.jp/i/42572/1121/resize/d42572-1121-d1857318f5fe2839242e-0.png",
       "sourceId": "gsc",
