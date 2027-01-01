@@ -1,33 +1,51 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-31T01:04:39.096Z",
+  "syncedAt": "2027-01-01T01:05:10.122Z",
   "health": [
     {
       "id": "gsc",
-      "attempt": "2026-12-31T01:04:15.478Z",
-      "success": "2026-12-31T01:04:15.478Z",
+      "attempt": "2027-01-01T01:04:45.662Z",
+      "success": "2027-01-01T01:04:45.662Z",
       "error": null
     },
     {
       "id": "bandai",
-      "attempt": "2026-12-31T01:04:15.478Z",
-      "success": "2026-12-31T01:04:15.478Z",
+      "attempt": "2027-01-01T01:04:45.662Z",
+      "success": "2027-01-01T01:04:45.662Z",
       "error": null
     },
     {
       "id": "sanrio",
-      "attempt": "2026-12-31T01:04:15.478Z",
-      "success": "2026-12-31T01:04:15.478Z",
+      "attempt": "2027-01-01T01:04:45.662Z",
+      "success": "2027-01-01T01:04:45.662Z",
       "error": null
     },
     {
       "id": "amnibus",
-      "attempt": "2026-12-31T01:04:15.478Z",
-      "success": "2026-12-31T01:04:15.478Z",
+      "attempt": "2027-01-01T01:04:45.662Z",
+      "success": "2027-01-01T01:04:45.662Z",
       "error": null
     }
   ],
   "articles": [
+    {
+      "sourceId": "gsc",
+      "title": "《地狱乐 Paradise Battle》公布跨年福利，包括新春精选阶梯卡池、新春福袋及亚左兄弟的新春活动",
+      "originalTitle": "『地獄楽 パラダイスバトル』年末年始のお得な施策を一挙公開！「ステップアップガチャ新春ピックアップ」や「新春福袋」、亜左兄弟の新春イベント情報をお届け！",
+      "url": "https://prtimes.jp/main/html/rd/p/000001119.000042572.html",
+      "publishedAt": "2026-12-31T03:00:01.000Z",
+      "region": "日本",
+      "type": "活动",
+      "ips": [],
+      "brands": [
+        "GSC"
+      ],
+      "translation": "GPT 翻译",
+      "productKeywords": [
+        "地狱乐 亚左兄弟",
+        "地狱乐"
+      ]
+    },
     {
       "sourceId": "amnibus",
       "title": "《明日方舟：终末地》与东武动物公园确定举办联动活动",
